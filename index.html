@@ -1,0 +1,2325 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>VisualTrans 3D — Transformaciones Lineales en ℝ³</title>
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/jpeg;base64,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" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            surface: {
+              950: '#070b14',
+              900: '#0b1120',
+              850: '#111827',
+              800: '#162032',
+              700: '#1e293b',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #070b14;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    #canvas-container {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    /* Custom scrollbars */
+    .custom-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+    /* Range sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #1e293b;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #38bdf8;
+      border: 2px solid #0b1120;
+      margin-top: -6px;
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+      transition: transform 0.12s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:active {
+      transform: scale(1.15);
+    }
+
+    /* Mobile bottom sheet transitions */
+    @media (max-width: 1023px) {
+      #control-panel {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 68vh;
+        max-height: 78vh;
+        border-radius: 1.25rem 1.25rem 0 0;
+        transform: translateY(calc(100% - 64px));
+        transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        z-index: 30;
+        box-shadow: 0 -10px 35px rgba(0, 0, 0, 0.6);
+      }
+      #control-panel.sheet-open {
+        transform: translateY(0);
+      }
+    }
+
+    .matrix-bracket-left {
+      border-left: 2px solid #64748b;
+      border-top: 2px solid #64748b;
+      border-bottom: 2px solid #64748b;
+      border-radius: 6px 0 0 6px;
+    }
+    .matrix-bracket-right {
+      border-right: 2px solid #64748b;
+      border-top: 2px solid #64748b;
+      border-bottom: 2px solid #64748b;
+      border-radius: 0 6px 6px 0;
+    }
+    .cell-invalid {
+      border-color: #ef4444 !important;
+      background-color: rgba(239, 68, 68, 0.14) !important;
+    }
+    .pulse-alert {
+      animation: pulseAlert 1.8s infinite;
+    }
+    @keyframes pulseAlert {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.45); }
+      50% { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+    }
+
+    /* Light / Academic Theme Overrides */
+    body.theme-light { background-color: #f1f5f9 !important; color: #0f172a !important; }
+    body.theme-light #control-panel { background-color: #ffffff !important; border-color: #cbd5e1 !important; }
+    body.theme-light #control-panel nav { background-color: #f8fafc !important; border-color: #e2e8f0 !important; }
+    body.theme-light .bg-surface-900, body.theme-light .bg-surface-900\/85, body.theme-light .bg-surface-900\/90, body.theme-light .bg-surface-900\/80 {
+      background-color: rgba(255, 255, 255, 0.92) !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    body.theme-light .bg-surface-850 { background-color: #f8fafc !important; border-color: #e2e8f0 !important; }
+    body.theme-light .bg-surface-950, body.theme-light .bg-surface-950\/60, body.theme-light .bg-surface-950\/70 { background-color: #e2e8f0 !important; }
+    body.theme-light .bg-slate-800 { background-color: #e2e8f0 !important; color: #0f172a !important; border-color: #cbd5e1 !important; }
+    body.theme-light .text-white { color: #0f172a !important; }
+    body.theme-light .text-slate-100, body.theme-light .text-slate-200 { color: #1e293b !important; }
+    body.theme-light .text-slate-300 { color: #334155 !important; }
+    body.theme-light .text-slate-400 { color: #64748b !important; }
+    body.theme-light .border-slate-800, body.theme-light .border-slate-700, body.theme-light .border-slate-700\/60, body.theme-light .border-slate-700\/70 { border-color: #cbd5e1 !important; }
+    body.theme-light input[type="range"]::-webkit-slider-runnable-track { background: #cbd5e1; }
+    body.theme-light #btn-play, body.theme-light #btn-animate-apply, body.theme-light #btn-apply-comp-seq { color: #ffffff !important; }
+
+    /* Blueprint Theme Accent */
+    body.theme-blueprint #control-panel { background-color: #07192e !important; border-color: #1e3a5f !important; }
+    body.theme-blueprint .bg-surface-850 { background-color: #0b223d !important; border-color: #1d426c !important; }
+
+    /* Emerald Matrix Theme Accent */
+    body.theme-emerald #control-panel { background-color: #051612 !important; border-color: #114232 !important; }
+    body.theme-emerald .bg-surface-850 { background-color: #08211b !important; border-color: #155240 !important; }
+  </style>
+</head>
+<body class="flex flex-col lg:flex-row h-screen w-screen overflow-hidden bg-surface-950 text-slate-100">
+
+  <!-- MAIN 3D VIEWPORT -->
+  <main class="relative flex-1 h-full w-full overflow-hidden order-1 lg:order-2">
+    <div id="canvas-container" class="w-full h-full"></div>
+
+    <!-- Top Floating Bar (Mobile + Desktop) -->
+    <header class="pointer-events-none absolute top-0 left-0 right-0 z-20 flex items-start justify-between gap-2 p-3 sm:p-4">
+      <!-- Brand Pill -->
+      <div class="pointer-events-auto flex items-center gap-2.5 rounded-2xl bg-surface-900/85 backdrop-blur-md border border-slate-700/60 px-3 py-2 shadow-lg">
+        <img src="data:image/jpeg;base64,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" alt="Logotipo VisualTrans 3D" class="h-9 w-9 rounded-xl object-cover border border-sky-500/30 shadow-md shrink-0" />
+        <div class="leading-tight">
+          <h1 class="text-sm font-bold tracking-tight text-white">VisualTrans <span class="text-sky-400">3D</span></h1>
+          <p class="hidden sm:block text-[11px] text-slate-400">Transformaciones Lineales en ℝ³</p>
+        </div>
+      </div>
+
+      <!-- Live Determinant & Quick Actions -->
+      <div class="pointer-events-auto flex items-center gap-2">
+        <div id="hud-det-badge" class="flex items-center gap-2 rounded-2xl bg-surface-900/85 backdrop-blur-md border border-slate-700/60 px-3 py-2 shadow-lg">
+          <span class="text-[11px] font-medium text-slate-400">det(A)</span>
+          <span id="hud-det-val" class="font-mono text-sm font-bold text-emerald-400">1.00</span>
+          <span id="hud-rank-pill" class="hidden sm:inline-flex items-center rounded-md bg-slate-800 px-1.5 py-0.5 text-[10px] font-semibold text-slate-300">Rango 3</span>
+        </div>
+
+        <button id="btn-info-modal" title="Acerca del proyecto y guía" class="flex h-10 w-10 items-center justify-center rounded-2xl bg-surface-900/85 backdrop-blur-md border border-slate-700/60 text-slate-300 hover:text-white hover:border-sky-500/60 transition shadow-lg">
+          <i data-lucide="info" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Collapsed Space Alert Banner -->
+    <div id="collapse-banner" class="hidden pointer-events-auto absolute top-16 sm:top-20 left-1/2 -translate-x-1/2 z-20 max-w-[92%] sm:max-w-md rounded-2xl bg-red-950/90 border border-red-500/70 px-4 py-2.5 text-center backdrop-blur-md shadow-xl pulse-alert">
+      <div class="flex items-center justify-center gap-2 text-red-200 font-semibold text-xs sm:text-sm">
+        <i data-lucide="alert-triangle" class="w-4 h-4 text-red-400 shrink-0"></i>
+        <span>Espacio colapsado (|A| = 0)</span>
+      </div>
+      <p id="collapse-detail" class="text-[11px] text-red-300/90 mt-0.5">El volumen colapsó a un plano 2D (Rango 2).</p>
+    </div>
+
+    <!-- Camera Presets Floating Toolbar (Right side) -->
+    <div class="pointer-events-auto absolute right-3 top-1/2 -translate-y-1/2 z-20 hidden sm:flex flex-col gap-1.5 rounded-2xl bg-surface-900/80 backdrop-blur-md border border-slate-700/60 p-1.5 shadow-lg">
+      <button data-cam="iso" title="Vista Isométrica" class="cam-btn h-8 w-9 rounded-xl text-[11px] font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition">3D</button>
+      <button data-cam="xy" title="Plano XY (desde Z)" class="cam-btn h-8 w-9 rounded-xl text-[11px] font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition">XY</button>
+      <button data-cam="xz" title="Plano XZ (desde Y)" class="cam-btn h-8 w-9 rounded-xl text-[11px] font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition">XZ</button>
+      <button data-cam="yz" title="Plano YZ (desde X)" class="cam-btn h-8 w-9 rounded-xl text-[11px] font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition">YZ</button>
+      <div class="h-px bg-slate-700/60 my-0.5"></div>
+      <button id="btn-cam-reset" title="Restablecer cámara" class="h-8 w-9 flex items-center justify-center rounded-xl text-slate-300 hover:bg-slate-800 hover:text-sky-400 transition">
+        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+      </button>
+    </div>
+
+    <!-- Live Basis Coordinates HUD (Bottom-Left on Desktop, Hidden on very small screens when sheet open) -->
+    <div id="basis-hud" class="pointer-events-none absolute left-3 bottom-20 lg:bottom-20 z-10 hidden md:flex flex-col gap-1 rounded-2xl bg-surface-900/80 backdrop-blur-md border border-slate-700/50 px-3 py-2 text-[11px] font-mono shadow-lg">
+      <div class="text-[10px] font-sans font-semibold uppercase tracking-wider text-slate-400 mb-0.5">Base transformada M(t)</div>
+      <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-red-500"></span><span class="text-red-300">T(i) =</span><span id="hud-ti" class="text-slate-200">(1.00, 0.00, 0.00)</span></div>
+      <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span><span class="text-emerald-300">T(j) =</span><span id="hud-tj" class="text-slate-200">(0.00, 1.00, 0.00)</span></div>
+      <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-blue-500"></span><span class="text-blue-300">T(k) =</span><span id="hud-tk" class="text-slate-200">(0.00, 0.00, 1.00)</span></div>
+    </div>
+
+    <!-- Floating Animation Playback Bar (Bottom Center) -->
+    <div class="pointer-events-auto absolute bottom-20 lg:bottom-4 left-3 right-3 lg:left-1/2 lg:right-auto lg:-translate-x-1/2 lg:w-[480px] z-20 rounded-2xl bg-surface-900/90 backdrop-blur-md border border-slate-700/70 px-3 py-2.5 shadow-2xl">
+      <div class="flex items-center gap-2.5">
+        <button id="btn-play" title="Reproducir / Pausar animación" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-bold transition shadow-md">
+          <i id="icon-play" data-lucide="play" class="w-4 h-4 fill-current"></i>
+        </button>
+        <button id="btn-reset-t" title="Volver al estado original (t = 0)" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition">
+          <i data-lucide="skip-back" class="w-4 h-4"></i>
+        </button>
+        <div class="flex-1 flex flex-col gap-0.5 min-w-0">
+          <div class="flex items-center justify-between text-[11px]">
+            <span id="anim-stage-label" class="font-medium text-slate-300 truncate">Interpolación M(t)</span>
+            <span id="t-value-label" class="font-mono font-semibold text-sky-400">t = 1.00</span>
+          </div>
+          <input id="slider-t" type="range" min="0" max="1" step="0.005" value="1" class="w-full" aria-label="Progreso de transformación" />
+        </div>
+        <button id="btn-loop" title="Repetir en bucle" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-800 text-slate-400 hover:text-white transition">
+          <i data-lucide="repeat" class="w-4 h-4"></i>
+        </button>
+        <button id="btn-speed" title="Velocidad de animación" class="h-9 px-2 shrink-0 rounded-xl bg-slate-800 text-xs font-mono font-semibold text-slate-300 hover:text-white transition">1x</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- DARK CONTROL PANEL (Desktop Left Sidebar / Mobile Bottom Sheet) -->
+  <aside id="control-panel" class="order-2 lg:order-1 lg:w-[400px] xl:w-[420px] lg:h-full bg-surface-900 border-t lg:border-t-0 lg:border-r border-slate-800 flex flex-col shrink-0">
+    <!-- Mobile Drag Handle / Toggle Header -->
+    <button id="mobile-sheet-toggle" type="button" class="lg:hidden flex items-center justify-between px-4 h-16 shrink-0 border-b border-slate-800/80 w-full text-left">
+      <div class="flex items-center gap-2.5">
+        <div class="h-1.5 w-10 rounded-full bg-slate-600 absolute top-2 left-1/2 -translate-x-1/2"></div>
+        <i data-lucide="sliders-horizontal" class="w-4 h-4 text-sky-400"></i>
+        <span class="text-sm font-semibold text-white">Panel de Control 3×3</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span id="mobile-sheet-hint" class="text-xs text-sky-400 font-medium">Abrir</span>
+        <i id="mobile-sheet-chevron" data-lucide="chevron-up" class="w-4 h-4 text-slate-400 transition-transform"></i>
+      </div>
+    </button>
+
+    <!-- Navigation Tabs -->
+    <nav class="grid grid-cols-4 gap-1 p-2 bg-surface-950/60 border-b border-slate-800 shrink-0" role="tablist">
+      <button data-tab="matrix" class="tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30 transition">
+        <i data-lucide="grid-3x3" class="w-4 h-4"></i>
+        <span>Matriz</span>
+      </button>
+      <button data-tab="presets" class="tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent transition">
+        <i data-lucide="sparkles" class="w-4 h-4"></i>
+        <span>Preajustes</span>
+      </button>
+      <button data-tab="compose" class="tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent transition">
+        <i data-lucide="layers" class="w-4 h-4"></i>
+        <span>Componer</span>
+      </button>
+      <button data-tab="analysis" class="tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent transition">
+        <i data-lucide="sigma" class="w-4 h-4"></i>
+        <span>Análisis</span>
+      </button>
+    </nav>
+
+    <!-- Tab Panels Container -->
+    <div class="flex-1 overflow-y-auto custom-scroll p-4 space-y-4">
+
+      <!-- TAB 1: MATRIX & SCENE CONTROLS -->
+      <section id="tab-matrix" class="tab-content space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-sm font-semibold text-white">Matriz de Transformación A</h2>
+            <p class="text-[11px] text-slate-400">Acepta expresiones: <code class="text-sky-300">cos(45°)</code>, <code class="text-sky-300">sen(45°)</code>, <code class="text-sky-300">sqrt(2)</code>, <code class="text-sky-300">1/2</code></p>
+          </div>
+          <button id="btn-identity" class="rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition">
+            Identidad
+          </button>
+        </div>
+
+        <!-- 3x3 Matrix Input Grid -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3">
+          <div class="grid grid-cols-3 gap-2 mb-1.5 text-center text-[11px] font-mono font-semibold">
+            <span class="text-red-400">T(i)</span>
+            <span class="text-emerald-400">T(j)</span>
+            <span class="text-blue-400">T(k)</span>
+          </div>
+          <div class="flex items-stretch gap-1.5">
+            <div class="w-2 matrix-bracket-left shrink-0"></div>
+            <div id="matrix-grid" class="grid grid-cols-3 gap-2 flex-1">
+              <!-- 9 inputs injected cleanly or declared directly -->
+              <input id="m-0-0" data-r="0" data-c="0" type="text" value="1" class="mat-input w-full rounded-xl bg-surface-900 border border-red-500/30 focus:border-red-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-0-1" data-r="0" data-c="1" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-emerald-500/30 focus:border-emerald-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-0-2" data-r="0" data-c="2" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-blue-500/30 focus:border-blue-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+
+              <input id="m-1-0" data-r="1" data-c="0" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-red-500/30 focus:border-red-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-1-1" data-r="1" data-c="1" type="text" value="1" class="mat-input w-full rounded-xl bg-surface-900 border border-emerald-500/30 focus:border-emerald-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-1-2" data-r="1" data-c="2" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-blue-500/30 focus:border-blue-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+
+              <input id="m-2-0" data-r="2" data-c="0" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-red-500/30 focus:border-red-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-2-1" data-r="2" data-c="1" type="text" value="0" class="mat-input w-full rounded-xl bg-surface-900 border border-emerald-500/30 focus:border-emerald-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+              <input id="m-2-2" data-r="2" data-c="2" type="text" value="1" class="mat-input w-full rounded-xl bg-surface-900 border border-blue-500/30 focus:border-blue-400 focus:outline-none px-2 py-2 text-center font-mono text-sm text-white transition" />
+            </div>
+            <div class="w-2 matrix-bracket-right shrink-0"></div>
+          </div>
+
+          <div id="matrix-error" class="hidden mt-2 rounded-lg bg-red-950/60 border border-red-500/40 px-2.5 py-1.5 text-[11px] text-red-300"></div>
+
+          <div class="mt-3 flex gap-2">
+            <button id="btn-animate-apply" class="flex-1 flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 active:scale-[0.98] py-2.5 text-xs font-bold text-slate-950 transition shadow">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+              <span>Animar Transformación</span>
+            </button>
+            <button id="btn-random-mat" title="Matriz aleatoria" class="flex items-center justify-center gap-1 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-2.5 text-xs font-medium text-slate-200 transition">
+              <i data-lucide="dice-5" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Parametric Controls (Scale & Rotation Sliders) -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-200">Generador Rápido por Ángulo</span>
+            <span id="quick-angle-label" class="font-mono text-xs text-sky-400">0°</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="quick-axis" class="rounded-xl bg-surface-900 border border-slate-700 px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-sky-500">
+              <option value="z">Rotación Eje Z</option>
+              <option value="x">Rotación Eje X</option>
+              <option value="y">Rotación Eje Y</option>
+              <option value="shear">Trasquilado XY</option>
+            </select>
+            <input id="quick-param-slider" type="range" min="-180" max="180" step="5" value="0" class="flex-1" />
+          </div>
+        </div>
+
+        <!-- Custom Vector v & T(v) -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-1.5">
+              <span class="h-2.5 w-2.5 rounded-full bg-amber-400"></span>
+              <span class="text-xs font-semibold text-white">Vector de Prueba v</span>
+            </div>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer text-[11px] text-slate-400">
+              <input id="chk-show-vec" type="checkbox" checked class="accent-amber-400 rounded" />
+              <span>Mostrar</span>
+            </label>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <label class="flex items-center gap-1 rounded-xl bg-surface-900 border border-slate-700/80 px-2 py-1.5">
+              <span class="text-[11px] font-mono text-red-400">x</span>
+              <input id="vec-x" type="number" step="0.5" value="1" class="w-full bg-transparent text-xs font-mono text-white text-right focus:outline-none" />
+            </label>
+            <label class="flex items-center gap-1 rounded-xl bg-surface-900 border border-slate-700/80 px-2 py-1.5">
+              <span class="text-[11px] font-mono text-emerald-400">y</span>
+              <input id="vec-y" type="number" step="0.5" value="1.5" class="w-full bg-transparent text-xs font-mono text-white text-right focus:outline-none" />
+            </label>
+            <label class="flex items-center gap-1 rounded-xl bg-surface-900 border border-slate-700/80 px-2 py-1.5">
+              <span class="text-[11px] font-mono text-blue-400">z</span>
+              <input id="vec-z" type="number" step="0.5" value="0.5" class="w-full bg-transparent text-xs font-mono text-white text-right focus:outline-none" />
+            </label>
+          </div>
+          <div class="rounded-xl bg-surface-900/90 border border-amber-500/25 px-3 py-2 text-xs font-mono flex items-center justify-between">
+            <span class="text-amber-300">T(v) = Av =</span>
+            <span id="vec-result" class="text-white font-semibold">(1.00, 1.50, 0.50)</span>
+          </div>
+        </div>
+
+        <!-- 3D Object & Visual Options -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Objeto Geométrico 3D</span>
+          </div>
+          <div class="grid grid-cols-2 gap-1.5" id="object-selector">
+            <button data-obj="unit-cube" class="obj-btn rounded-xl px-2.5 py-2 text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/40 text-left transition">Cubo Unitario [0,1]³</button>
+            <button data-obj="centered-cube" class="obj-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Cubo Centrado</button>
+            <button data-obj="house" class="obj-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Prisma Asimétrico</button>
+            <button data-obj="sphere" class="obj-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Esfera Geodésica</button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 pt-1 text-xs text-slate-300">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-ghost" type="checkbox" checked class="accent-sky-400" />
+              <span>Referencia original</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-deform-grid" type="checkbox" checked class="accent-sky-400" />
+              <span>Grilla deformable</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-eigenvectors" type="checkbox" checked class="accent-cyan-400" />
+              <span>Autovectores</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-trails" type="checkbox" class="accent-amber-400" />
+              <span>Rastro de trayecto</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-labels" type="checkbox" checked class="accent-sky-400" />
+              <span>Etiquetas 3D</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input id="chk-basis" type="checkbox" checked class="accent-sky-400" />
+              <span>Base (i, j, k)</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer col-span-2">
+              <input id="chk-axis-numbers" type="checkbox" checked class="accent-sky-400" />
+              <span>Enumeración en el plano (ejes X, Y, Z)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Appearance & Background Color Controls -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Aspecto y Fondo 3D</span>
+            <span id="theme-active-label" class="text-[10px] font-medium text-sky-400">Oscuro Tech</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-1.5" id="theme-selector">
+            <button type="button" data-theme="dark" class="theme-btn rounded-xl px-2.5 py-2 text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/40 text-left transition">Oscuro Tech</button>
+            <button type="button" data-theme="light" class="theme-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Claro Académico</button>
+            <button type="button" data-theme="blueprint" class="theme-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Plano Técnico</button>
+            <button type="button" data-theme="emerald" class="theme-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition">Matriz Esmeralda</button>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <span class="text-[11px] text-slate-400">Color de fondo:</span>
+            <div class="flex items-center gap-1.5">
+              <button type="button" data-bg="#070b14" title="Obsidiana" class="bg-swatch h-6 w-6 rounded-full border-2 border-sky-400" style="background:#070b14"></button>
+              <button type="button" data-bg="#0f172a" title="Azul Noche" class="bg-swatch h-6 w-6 rounded-full border border-slate-500" style="background:#0f172a"></button>
+              <button type="button" data-bg="#0a2540" title="Blueprint" class="bg-swatch h-6 w-6 rounded-full border border-slate-500" style="background:#0a2540"></button>
+              <button type="button" data-bg="#18181b" title="Grafito" class="bg-swatch h-6 w-6 rounded-full border border-slate-500" style="background:#18181b"></button>
+              <button type="button" data-bg="#f1f5f9" title="Blanco Pizarra" class="bg-swatch h-6 w-6 rounded-full border border-slate-400" style="background:#f1f5f9"></button>
+              <label title="Color personalizado" class="relative flex h-6 w-6 cursor-pointer items-center justify-center rounded-full border border-slate-500 overflow-hidden bg-gradient-to-tr from-pink-500 via-amber-400 to-sky-400">
+                <input id="bg-color-picker" type="color" value="#070b14" class="opacity-0 absolute inset-0 cursor-pointer w-full h-full" />
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: PRESETS -->
+      <section id="tab-presets" class="tab-content hidden space-y-3">
+        <div>
+          <h2 class="text-sm font-semibold text-white">Transformaciones Elementales</h2>
+          <p class="text-[11px] text-slate-400">Toca un preajuste para cargar la matriz y animarla en ℝ³.</p>
+        </div>
+
+        <div class="space-y-2.5" id="presets-container">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </section>
+
+      <!-- TAB 3: COMPOSITION (M_final = M2 * M1) -->
+      <section id="tab-compose" class="tab-content hidden space-y-3.5">
+        <div>
+          <h2 class="text-sm font-semibold text-white">Composición: M<sub class="text-sky-400">final</sub> = M<sub class="text-purple-400">2</sub> × M<sub class="text-emerald-400">1</sub></h2>
+          <p class="text-[11px] text-slate-400">Primero aplica M₁ y luego M₂. Comprueba visualmente que la multiplicación matricial <strong>no es conmutativa</strong>.</p>
+        </div>
+
+        <!-- Selectors for M1 and M2 -->
+        <div class="grid grid-cols-1 gap-3">
+          <div class="rounded-2xl bg-surface-850 border border-emerald-500/30 p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-emerald-400">1ª Transformación (M₁)</span>
+              <select id="comp-m1-select" class="rounded-lg bg-surface-900 border border-slate-700 px-2 py-1 text-xs text-slate-200 focus:outline-none focus:border-emerald-400"></select>
+            </div>
+            <div id="comp-m1-preview" class="grid grid-cols-3 gap-1 font-mono text-[11px] text-center text-slate-300 bg-surface-900/80 rounded-xl p-2"></div>
+          </div>
+
+          <div class="flex justify-center -my-1.5 relative z-10">
+            <button id="btn-swap-comp" title="Intercambiar M1 y M2 para comprobar no conmutatividad" class="flex items-center gap-1.5 rounded-full bg-surface-800 hover:bg-slate-700 border border-slate-600 px-3 py-1 text-[11px] font-semibold text-sky-300 shadow transition">
+              <i data-lucide="arrow-up-down" class="w-3.5 h-3.5"></i>
+              <span>Invertir orden (M₁ × M₂)</span>
+            </button>
+          </div>
+
+          <div class="rounded-2xl bg-surface-850 border border-purple-500/30 p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-purple-400">2ª Transformación (M₂)</span>
+              <select id="comp-m2-select" class="rounded-lg bg-surface-900 border border-slate-700 px-2 py-1 text-xs text-slate-200 focus:outline-none focus:border-purple-400"></select>
+            </div>
+            <div id="comp-m2-preview" class="grid grid-cols-3 gap-1 font-mono text-[11px] text-center text-slate-300 bg-surface-900/80 rounded-xl p-2"></div>
+          </div>
+        </div>
+
+        <!-- Commutativity Check & Result -->
+        <div id="comp-comm-box" class="rounded-2xl border p-3 text-xs space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold">Resultado M₂ × M₁</span>
+            <span id="comp-comm-badge" class="rounded-full px-2 py-0.5 text-[10px] font-bold"></span>
+          </div>
+          <div id="comp-res-preview" class="grid grid-cols-3 gap-1 font-mono text-xs text-center text-white bg-surface-950/70 rounded-xl p-2"></div>
+          <p id="comp-comm-note" class="text-[11px] text-slate-300 leading-relaxed"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button id="btn-apply-comp-seq" class="flex items-center justify-center gap-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 py-2.5 px-2 text-xs font-bold text-slate-950 transition">
+            <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+            <span>Animar en 2 fases</span>
+          </button>
+          <button id="btn-load-comp-mat" class="flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 py-2.5 px-2 text-xs font-semibold text-white transition">
+            <i data-lucide="arrow-right-circle" class="w-3.5 h-3.5"></i>
+            <span>Cargar en Matriz A</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- TAB 4: MATHEMATICAL ANALYSIS -->
+      <section id="tab-analysis" class="tab-content hidden space-y-3.5">
+        <div>
+          <h2 class="text-sm font-semibold text-white">Análisis Geométrico y Algebraico</h2>
+          <p class="text-[11px] text-slate-400">Cálculo en tiempo real sobre la matriz A actual.</p>
+        </div>
+
+        <!-- Key Metrics Grid -->
+        <div class="grid grid-cols-2 gap-2">
+          <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3">
+            <div class="text-[11px] text-slate-400">Determinante det(A)</div>
+            <div id="an-det" class="font-mono text-lg font-bold text-emerald-400 mt-0.5">1.000</div>
+            <div id="an-orient" class="text-[10px] text-slate-400 mt-0.5">Preserva orientación</div>
+          </div>
+          <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3">
+            <div class="text-[11px] text-slate-400">Volumen &amp; Rango</div>
+            <div id="an-vol" class="font-mono text-lg font-bold text-sky-400 mt-0.5">1.000 u³</div>
+            <div id="an-rank" class="text-[10px] text-slate-400 mt-0.5">Rango: 3 | Nulidad: 0</div>
+          </div>
+        </div>
+
+        <!-- Step-by-step Cofactor Determinant -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Expansión por Cofactores</span>
+            <span class="text-[10px] font-mono text-slate-400">tr(A) = <span id="an-trace" class="text-slate-200">3.00</span></span>
+          </div>
+          <div id="an-cofactor-steps" class="font-mono text-[11px] text-slate-300 bg-surface-900 rounded-xl p-2.5 leading-relaxed break-all"></div>
+        </div>
+
+        <!-- Characteristic Polynomial & Eigenvalues / Eigenvectors -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Autovalores (λ) y Autovectores</span>
+            <span class="inline-flex items-center gap-1 text-[10px] text-cyan-400">
+              <span class="h-2 w-2 rounded-full bg-cyan-400"></span>Ejes invariantes
+            </span>
+          </div>
+          <div id="an-charpoly" class="font-mono text-[11px] text-sky-300 bg-surface-900 rounded-xl px-2.5 py-2"></div>
+          <div id="an-eigen-list" class="space-y-1.5"></div>
+        </div>
+
+        <!-- Step-by-step T(v) = Av (Procedure 1 from PDF) -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-1.5">
+          <span class="text-xs font-semibold text-amber-300">Procedimiento 1: Producto T(v) = Av</span>
+          <div id="an-tv-steps" class="font-mono text-[11px] text-slate-300 bg-surface-900 rounded-xl p-2.5 space-y-1"></div>
+        </div>
+
+        <!-- Linearity Verification -->
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-white">Verificación de Linealidad</span>
+            <span class="rounded-full bg-emerald-500/15 text-emerald-400 px-2 py-0.5 text-[10px] font-semibold">Cumple ℝ³</span>
+          </div>
+          <div id="an-linearity" class="font-mono text-[11px] text-slate-400 leading-relaxed"></div>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <!-- INFO / ABOUT MODAL -->
+  <div id="info-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="w-full max-w-lg max-h-[85vh] overflow-y-auto custom-scroll rounded-3xl bg-surface-900 border border-slate-700 p-5 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div class="flex items-center gap-2.5">
+          <img src="data:image/jpeg;base64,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" alt="Logotipo VisualTrans 3D" class="h-10 w-10 rounded-xl object-cover border border-sky-500/30 shadow-md shrink-0" />
+          <div>
+            <h3 class="text-base font-bold text-white">VisualTrans 3D</h3>
+            <p class="text-xs text-slate-400">ESPOCH — Ingeniería de Software • Álgebra Lineal</p>
+          </div>
+        </div>
+        <button id="btn-close-modal" class="h-8 w-8 flex items-center justify-center rounded-xl bg-slate-800 text-slate-400 hover:text-white transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-2 text-xs text-slate-300 leading-relaxed">
+        <p>Simulador tridimensional interactivo para visualizar en tiempo real el efecto geométrico de cualquier matriz de transformación lineal <span class="font-mono text-sky-300">3×3</span> en el espacio vectorial <span class="font-mono text-sky-300">ℝ³</span>.</p>
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-1.5">
+          <div class="font-semibold text-white">Controles táctiles y de ratón</div>
+          <ul class="list-disc pl-4 space-y-1 text-slate-400">
+            <li><strong class="text-slate-200">Rotar cámara:</strong> Arrastrar con 1 dedo o clic izquierdo.</li>
+            <li><strong class="text-slate-200">Zoom:</strong> Pellizcar con 2 dedos o rueda del ratón.</li>
+            <li><strong class="text-slate-200">Paneo:</strong> Arrastrar con 2 dedos o clic derecho / Shift + clic.</li>
+            <li><strong class="text-slate-200">Expresiones:</strong> Escribe <code class="text-sky-300">cos(45°)</code>, <code class="text-sky-300">sen(60°)</code>, <code class="text-sky-300">-1/2</code> o <code class="text-sky-300">sqrt(3)/2</code> en cualquier celda.</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-surface-850 border border-slate-800 p-3 space-y-1">
+          <div class="font-semibold text-white">Equipo de Desarrollo</div>
+          <p class="text-slate-400">Alan Santiago Bermeo Ruiz • Valeria Elizabeth Cando Lliguisupa • Keyla Naomy Cordova Sarmiento • Luis Manuel Intriago Guaman • Karen Samanta Sánchez Mejía</p>
+          <p class="text-slate-500 pt-1">Docente: ING. Rómulo Rivera, Mgs. — Facultad de Informática y Electrónica</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. SAFE MATHEMATICAL EXPRESSION PARSER (Supports cos(45°), sen(45°), etc.)
+       ========================================================================= */
+    function parseMathExpr(raw) {
+      if (raw === null || raw === undefined) return NaN;
+      let s = String(raw).trim().toLowerCase();
+      if (!s) return NaN;
+
+      // Normalize unicode minus, comma decimals, Spanish functions, constants
+      s = s.replace(/−/g, '-').replace(/,/g, '.').replace(/π/g, 'pi');
+      s = s.replace(/\braiz\b/g, 'sqrt').replace(/\bsen\b/g, 'sin');
+
+      // Tokenizer
+      const tokens = [];
+      let i = 0;
+      while (i < s.length) {
+        const ch = s[i];
+        if (/\s/.test(ch)) { i++; continue; }
+        if (/[0-9.]/.test(ch)) {
+          let num = '';
+          let dotCount = 0;
+          while (i < s.length && /[0-9.]/.test(s[i])) {
+            if (s[i] === '.') dotCount++;
+            if (dotCount > 1) return NaN;
+            num += s[i++];
+          }
+          if (s[i] === 'e' && /[+-0-9]/.test(s[i + 1] || '')) {
+            num += s[i++];
+            if (s[i] === '+' || s[i] === '-') num += s[i++];
+            while (i < s.length && /[0-9]/.test(s[i])) num += s[i++];
+          }
+          tokens.push({ type: 'num', val: parseFloat(num) });
+          continue;
+        }
+        if (/[a-z]/.test(ch)) {
+          let id = '';
+          while (i < s.length && /[a-z]/.test(s[i])) id += s[i++];
+          if (id === 'pi') tokens.push({ type: 'num', val: Math.PI });
+          else if (id === 'e') tokens.push({ type: 'num', val: Math.E });
+          else if (id === 'deg') tokens.push({ type: 'deg' });
+          else tokens.push({ type: 'fn', val: id });
+          continue;
+        }
+        if (ch === '°') {
+          tokens.push({ type: 'deg' });
+          i++;
+          continue;
+        }
+        if ('+-*/^()'.includes(ch)) {
+          tokens.push({ type: 'op', val: ch });
+          i++;
+          continue;
+        }
+        return NaN;
+      }
+
+      // Insert implicit multiplication (e.g., 2pi, 2cos(45°), (2)(3))
+      const expanded = [];
+      for (let k = 0; k < tokens.length; k++) {
+        const cur = tokens[k];
+        const prev = expanded[expanded.length - 1];
+        if (prev) {
+          const prevVal = prev.type === 'num' || prev.type === 'deg' || (prev.type === 'op' && prev.val === ')');
+          const curStart = cur.type === 'num' || cur.type === 'fn' || (cur.type === 'op' && cur.val === '(');
+          if (prevVal && curStart) expanded.push({ type: 'op', val: '*' });
+        }
+        expanded.push(cur);
+      }
+
+      let pos = 0;
+      const peek = () => expanded[pos];
+      const consume = () => expanded[pos++];
+
+      function parseExpr() {
+        let left = parseTerm();
+        while (peek() && peek().type === 'op' && (peek().val === '+' || peek().val === '-')) {
+          const op = consume().val;
+          const right = parseTerm();
+          left = op === '+' ? left + right : left - right;
+        }
+        return left;
+      }
+
+      function parseTerm() {
+        let left = parsePower();
+        while (peek() && peek().type === 'op' && (peek().val === '*' || peek().val === '/')) {
+          const op = consume().val;
+          const right = parsePower();
+          if (op === '/' && Math.abs(right) < 1e-15) return NaN;
+          left = op === '*' ? left * right : left / right;
+        }
+        return left;
+      }
+
+      function parsePower() {
+        let base = parseUnary();
+        if (peek() && peek().type === 'op' && peek().val === '^') {
+          consume();
+          const exp = parsePower();
+          base = Math.pow(base, exp);
+        }
+        return base;
+      }
+
+      function parseUnary() {
+        if (peek() && peek().type === 'op' && (peek().val === '+' || peek().val === '-')) {
+          const op = consume().val;
+          const val = parseUnary();
+          return op === '-' ? -val : val;
+        }
+        return parsePostfix();
+      }
+
+      function parsePostfix() {
+        let val = parsePrimary();
+        while (peek() && peek().type === 'deg') {
+          consume();
+          val = val * (Math.PI / 180);
+        }
+        return val;
+      }
+
+      function parsePrimary() {
+        const tok = peek();
+        if (!tok) return NaN;
+        if (tok.type === 'num') {
+          consume();
+          return tok.val;
+        }
+        if (tok.type === 'fn') {
+          const fn = consume().val;
+          if (!peek() || peek().type !== 'op' || peek().val !== '(') return NaN;
+          consume();
+          const arg = parseExpr();
+          if (!peek() || peek().type !== 'op' || peek().val !== ')') return NaN;
+          consume();
+          switch (fn) {
+            case 'sin': return Math.sin(arg);
+            case 'cos': return Math.cos(arg);
+            case 'tan': return Math.tan(arg);
+            case 'asin': return Math.asin(arg);
+            case 'acos': return Math.acos(arg);
+            case 'atan': return Math.atan(arg);
+            case 'sqrt': return arg < 0 ? NaN : Math.sqrt(arg);
+            case 'abs': return Math.abs(arg);
+            default: return NaN;
+          }
+        }
+        if (tok.type === 'op' && tok.val === '(') {
+          consume();
+          const val = parseExpr();
+          if (!peek() || peek().type !== 'op' || peek().val !== ')') return NaN;
+          consume();
+          return val;
+        }
+        return NaN;
+      }
+
+      const result = parseExpr();
+      if (pos !== expanded.length || !Number.isFinite(result)) return NaN;
+      return Math.abs(result) < 1e-12 ? 0 : result;
+    }
+
+    /* =========================================================================
+       2. LINEAR ALGEBRA ENGINE (R^3)
+       ========================================================================= */
+    const IDENTITY = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+
+    function fmtNum(n, dec = 2) {
+      if (!Number.isFinite(n)) return '0.00';
+      const v = Math.abs(n) < 1e-9 ? 0 : n;
+      return v.toFixed(dec);
+    }
+
+    function matVecMul(A, v) {
+      return [
+        A[0][0] * v[0] + A[0][1] * v[1] + A[0][2] * v[2],
+        A[1][0] * v[0] + A[1][1] * v[1] + A[1][2] * v[2],
+        A[2][0] * v[0] + A[2][1] * v[1] + A[2][2] * v[2],
+      ];
+    }
+
+    function matMul(B, A) {
+      const C = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          C[r][c] = B[r][0] * A[0][c] + B[r][1] * A[1][c] + B[r][2] * A[2][c];
+        }
+      }
+      return C;
+    }
+
+    function matLerp(M0, M1, t) {
+      return [0, 1, 2].map(r => [0, 1, 2].map(c => M0[r][c] * (1 - t) + M1[r][c] * t));
+    }
+
+    function det3(A) {
+      const m0 = A[1][1] * A[2][2] - A[1][2] * A[2][1];
+      const m1 = A[1][0] * A[2][2] - A[1][2] * A[2][0];
+      const m2 = A[1][0] * A[2][1] - A[1][1] * A[2][0];
+      const d = A[0][0] * m0 - A[0][1] * m1 + A[0][2] * m2;
+      return Math.abs(d) < 1e-10 ? 0 : d;
+    }
+
+    function trace3(A) {
+      return A[0][0] + A[1][1] + A[2][2];
+    }
+
+    function rank3(A, eps = 1e-6) {
+      const M = A.map(row => row.slice());
+      let rank = 0;
+      for (let col = 0; col < 3 && rank < 3; col++) {
+        let pivot = rank;
+        for (let r = rank + 1; r < 3; r++) {
+          if (Math.abs(M[r][col]) > Math.abs(M[pivot][col])) pivot = r;
+        }
+        if (Math.abs(M[pivot][col]) < eps) continue;
+        [M[rank], M[pivot]] = [M[pivot], M[rank]];
+        const div = M[rank][col];
+        for (let c = col; c < 3; c++) M[rank][c] /= div;
+        for (let r = 0; r < 3; r++) {
+          if (r !== rank) {
+            const factor = M[r][col];
+            for (let c = col; c < 3; c++) M[r][c] -= factor * M[rank][c];
+          }
+        }
+        rank++;
+      }
+      return rank;
+    }
+
+    function normalizeVec(v) {
+      const len = Math.hypot(v[0], v[1], v[2]);
+      if (len < 1e-9) return null;
+      const u = [v[0] / len, v[1] / len, v[2] / len];
+      // Canonical sign
+      for (let i = 0; i < 3; i++) {
+        if (Math.abs(u[i]) > 1e-6) {
+          if (u[i] < 0) return [-u[0], -u[1], -u[2]];
+          break;
+        }
+      }
+      return u;
+    }
+
+    function nullspace3(B, eps = 1e-5) {
+      // RREF on 3x3 matrix B
+      const M = B.map(r => r.slice());
+      const pivotCols = [];
+      let row = 0;
+      for (let col = 0; col < 3 && row < 3; col++) {
+        let p = row;
+        for (let r = row + 1; r < 3; r++) {
+          if (Math.abs(M[r][col]) > Math.abs(M[p][col])) p = r;
+        }
+        if (Math.abs(M[p][col]) < eps) continue;
+        [M[row], M[p]] = [M[p], M[row]];
+        const div = M[row][col];
+        for (let c = col; c < 3; c++) M[row][c] /= div;
+        for (let r = 0; r < 3; r++) {
+          if (r !== row) {
+            const f = M[r][col];
+            for (let c = col; c < 3; c++) M[r][c] -= f * M[row][c];
+          }
+        }
+        pivotCols.push(col);
+        row++;
+      }
+
+      const freeCols = [0, 1, 2].filter(c => !pivotCols.includes(c));
+      const basis = [];
+      for (const fc of freeCols) {
+        const v = [0, 0, 0];
+        v[fc] = 1;
+        for (let r = 0; r < pivotCols.length; r++) {
+          v[pivotCols[r]] = -M[r][fc];
+        }
+        const nv = normalizeVec(v);
+        if (nv) basis.push(nv);
+      }
+      return basis;
+    }
+
+    function solveEigen3(A) {
+      // Characteristic polynomial: lambda^3 - p*lambda^2 + q*lambda - r = 0
+      const p = trace3(A);
+      const q = (A[0][0] * A[1][1] - A[0][1] * A[1][0]) +
+                (A[0][0] * A[2][2] - A[0][2] * A[2][0]) +
+                (A[1][1] * A[2][2] - A[1][2] * A[2][1]);
+      const r = det3(A);
+
+      // Depressed cubic: y^3 + P*y + Q = 0, lambda = y + p/3
+      const P = q - (p * p) / 3;
+      const Q = -(2 * p * p * p) / 27 + (p * q) / 3 - r;
+      const disc = (Q * Q) / 4 + (P * P * P) / 27;
+
+      const eigenvalues = [];
+      if (disc > 1e-9) {
+        const sqrtD = Math.sqrt(disc);
+        const u = Math.cbrt(-Q / 2 + sqrtD);
+        const v = Math.cbrt(-Q / 2 - sqrtD);
+        const realRoot = u + v + p / 3;
+        const re = -(u + v) / 2 + p / 3;
+        const im = Math.abs((Math.sqrt(3) / 2) * (u - v));
+        eigenvalues.push({ re: realRoot, im: 0 });
+        eigenvalues.push({ re, im });
+        eigenvalues.push({ re, im: -im });
+      } else if (Math.abs(disc) <= 1e-9) {
+        const u = Math.cbrt(-Q / 2);
+        const r1 = 2 * u + p / 3;
+        const r2 = -u + p / 3;
+        eigenvalues.push({ re: r1, im: 0 }, { re: r2, im: 0 }, { re: r2, im: 0 });
+      } else {
+        const rho = Math.sqrt(-P / 3);
+        const cosArg = Math.max(-1, Math.min(1, (-Q / 2) / (rho * rho * rho)));
+        const theta = Math.acos(cosArg);
+        for (let k = 0; k < 3; k++) {
+          const y = 2 * rho * Math.cos((theta - 2 * Math.PI * k) / 3);
+          eigenvalues.push({ re: y + p / 3, im: 0 });
+        }
+      }
+
+      // Group real eigenvalues & compute eigenvectors
+      const realLambdas = eigenvalues.filter(e => Math.abs(e.im) < 1e-5).map(e => e.re);
+      const uniqueReal = [];
+      for (const lam of realLambdas) {
+        if (!uniqueReal.some(u => Math.abs(u - lam) < 1e-4)) uniqueReal.push(lam);
+      }
+
+      const realPairs = [];
+      for (const lam of uniqueReal) {
+        const B = [
+          [A[0][0] - lam, A[0][1], A[0][2]],
+          [A[1][0], A[1][1] - lam, A[1][2]],
+          [A[2][0], A[2][1], A[2][2] - lam],
+        ];
+        const vecs = nullspace3(B);
+        for (const v of vecs) {
+          realPairs.push({ lambda: lam, vector: v });
+        }
+      }
+
+      return { p, q, r, eigenvalues, realPairs };
+    }
+
+    function matsEqual(A, B, eps = 1e-4) {
+      for (let r = 0; r < 3; r++)
+        for (let c = 0; c < 3; c++)
+          if (Math.abs(A[r][c] - B[r][c]) > eps) return false;
+      return true;
+    }
+
+    /* =========================================================================
+       3. PRESET LIBRARY
+       ========================================================================= */
+    const PRESETS = [
+      {
+        id: 'rotZ90',
+        name: 'Rotación 90° en Z',
+        category: 'Rotación',
+        desc: 'Gira el espacio 90° antihorario alrededor del eje Z.',
+        expr: [['cos(90°)', '-sen(90°)', '0'], ['sen(90°)', 'cos(90°)', '0'], ['0', '0', '1']]
+      },
+      {
+        id: 'rotZ45',
+        name: 'Rotación 45° en Z',
+        category: 'Rotación',
+        desc: 'Usa funciones trigonométricas directas cos(45°) y sen(45°).',
+        expr: [['cos(45°)', '-sen(45°)', '0'], ['sen(45°)', 'cos(45°)', '0'], ['0', '0', '1']]
+      },
+      {
+        id: 'rotX60',
+        name: 'Rotación 60° en X',
+        category: 'Rotación',
+        desc: 'Inclina los ejes Y y Z manteniendo el eje X invariante.',
+        expr: [['1', '0', '0'], ['0', 'cos(60°)', '-sen(60°)'], ['0', 'sen(60°)', 'cos(60°)']]
+      },
+      {
+        id: 'scaleUniform',
+        name: 'Escalamiento Uniforme (2x)',
+        category: 'Escalamiento',
+        desc: 'Duplica todas las longitudes; el volumen crece 2³ = 8 veces.',
+        expr: [['2', '0', '0'], ['0', '2', '0'], ['0', '0', '2']]
+      },
+      {
+        id: 'scaleNonUniform',
+        name: 'Escalamiento No Uniforme',
+        category: 'Escalamiento',
+        desc: 'Estira X (1.8), comprime Y (0.5) y eleva Z (1.4).',
+        expr: [['1.8', '0', '0'], ['0', '0.5', '0'], ['0', '0', '1.4']]
+      },
+      {
+        id: 'shearXY',
+        name: 'Trasquilado (Cizallamiento XY)',
+        category: 'Trasquilado',
+        desc: 'Inclina el espacio preservando el volumen (det = 1).',
+        expr: [['1', '1', '0'], ['0', '1', '0'], ['0', '0', '1']]
+      },
+      {
+        id: 'shear3D',
+        name: 'Trasquilado 3D (Z sobre X,Y)',
+        category: 'Trasquilado',
+        desc: 'Desplaza las capas superiores en dirección X e Y.',
+        expr: [['1', '0', '0.8'], ['0', '1', '0.6'], ['0', '0', '1']]
+      },
+      {
+        id: 'reflectXY',
+        name: 'Reflexión sobre Plano XY',
+        category: 'Reflexión',
+        desc: 'Invierte la coordenada Z y cambia la orientación (det = -1).',
+        expr: [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '-1']]
+      },
+      {
+        id: 'projXY',
+        name: 'Proyección Plano XY (Colapso)',
+        category: 'Proyección',
+        desc: 'Colapsa la dimensión Z (det = 0, Rango 2).',
+        expr: [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '0']]
+      },
+      {
+        id: 'projLine',
+        name: 'Proyección a Recta (Eje X)',
+        category: 'Proyección',
+        desc: 'Colapsa todo el espacio 3D a una sola línea (Rango 1).',
+        expr: [['1', '0.5', '0.5'], ['0', '0', '0'], ['0', '0', '0']]
+      },
+      {
+        id: 'eigenDemo',
+        name: 'Demo Autovectores Reales',
+        category: 'Espectral',
+        desc: 'Matriz simétrica con 3 ejes invariantes reales visibles en 3D.',
+        expr: [['1.5', '0.5', '0'], ['0.5', '1.5', '0'], ['0', '0', '0.7']]
+      }
+    ];
+
+    function exprToMatrix(exprGrid) {
+      return exprGrid.map(row => row.map(cell => parseMathExpr(cell)));
+    }
+
+    /* =========================================================================
+       4. APPLICATION STATE
+       ========================================================================= */
+    const state = {
+      targetMatrix: [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
+      currentMatrix: [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
+      t: 1,
+      playing: false,
+      loop: false,
+      speed: 1,
+      mode: 'single', // 'single' or 'compose'
+      compM1: exprToMatrix(PRESETS[0].expr), // Rot Z 90
+      compM2: exprToMatrix(PRESETS[5].expr), // Shear XY
+      compM1Id: 'rotZ90',
+      compM2Id: 'shearXY',
+      customVec: [1, 1.5, 0.5],
+      objectType: 'unit-cube',
+      showGhost: true,
+      showDeformGrid: true,
+      showEigenvectors: true,
+      showTrails: false,
+      showLabels: true,
+      showBasis: true,
+      showCustomVec: true,
+      showAxisNumbers: true,
+      theme: 'dark',
+      bgColor: '#070b14',
+      meshColors: { pos: 0x38bdf8, posEdge: 0x7dd3fc, neg: 0xc084fc, negEdge: 0xe9d5ff },
+      eigenData: null,
+      lastFrameTime: 0
+    };
+
+    /* =========================================================================
+       5. THREE.JS 3D SCENE (Z-UP RIGHT-HANDED R^3)
+       ========================================================================= */
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x070b14);
+
+    const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 250);
+    camera.up.set(0, 0, 1); // Z-up matches standard Linear Algebra textbooks!
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    container.appendChild(renderer.domElement);
+
+    // Lighting
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.72);
+    scene.add(ambientLight);
+    const dirLight1 = new THREE.DirectionalLight(0xbae6fd, 0.85);
+    dirLight1.position.set(6, 7, 10);
+    scene.add(dirLight1);
+    const dirLight2 = new THREE.DirectionalLight(0x818cf8, 0.45);
+    dirLight2.position.set(-6, -5, -4);
+    scene.add(dirLight2);
+
+    // Custom Touch + Mouse Orbit/Pan/Zoom Camera Controller (Zero external dependency)
+    const camState = {
+      target: new THREE.Vector3(0.4, 0.4, 0.4),
+      radius: 6.2,
+      theta: Math.PI / 4,   // azimuth in XY plane
+      phi: Math.PI / 3.1,   // polar angle from +Z
+      targetRadius: 6.2,
+      targetTheta: Math.PI / 4,
+      targetPhi: Math.PI / 3.1,
+      targetCenter: new THREE.Vector3(0.4, 0.4, 0.4),
+      isDragging: false,
+      dragMode: 'orbit', // 'orbit' | 'pan'
+      prevX: 0,
+      prevY: 0,
+      pinchDist: 0,
+      pinchMidX: 0,
+      pinchMidY: 0
+    };
+
+    function updateCameraPosition() {
+      camState.theta += (camState.targetTheta - camState.theta) * 0.16;
+      camState.phi += (camState.targetPhi - camState.phi) * 0.16;
+      camState.radius += (camState.targetRadius - camState.radius) * 0.16;
+      camState.target.lerp(camState.targetCenter, 0.16);
+
+      const sinPhi = Math.sin(camState.phi);
+      camera.position.set(
+        camState.target.x + camState.radius * sinPhi * Math.cos(camState.theta),
+        camState.target.y + camState.radius * sinPhi * Math.sin(camState.theta),
+        camState.target.z + camState.radius * Math.cos(camState.phi)
+      );
+      camera.lookAt(camState.target);
+    }
+
+    function panCamera(dx, dy) {
+      const panSpeed = camState.radius * 0.0018;
+      const forward = new THREE.Vector3().subVectors(camState.target, camera.position).normalize();
+      const right = new THREE.Vector3().crossVectors(forward, camera.up).normalize();
+      const up = new THREE.Vector3().crossVectors(right, forward).normalize();
+      camState.targetCenter.addScaledVector(right, -dx * panSpeed);
+      camState.targetCenter.addScaledVector(up, dy * panSpeed);
+    }
+
+    const domEl = renderer.domElement;
+    domEl.addEventListener('contextmenu', e => e.preventDefault());
+    domEl.addEventListener('mousedown', e => {
+      camState.isDragging = true;
+      camState.dragMode = (e.button === 2 || e.shiftKey) ? 'pan' : 'orbit';
+      camState.prevX = e.clientX;
+      camState.prevY = e.clientY;
+    });
+    window.addEventListener('mousemove', e => {
+      if (!camState.isDragging) return;
+      const dx = e.clientX - camState.prevX;
+      const dy = e.clientY - camState.prevY;
+      camState.prevX = e.clientX;
+      camState.prevY = e.clientY;
+      if (camState.dragMode === 'orbit') {
+        camState.targetTheta -= dx * 0.008;
+        camState.targetPhi = Math.max(0.08, Math.min(Math.PI - 0.08, camState.targetPhi - dy * 0.008));
+      } else {
+        panCamera(dx, dy);
+      }
+    });
+    window.addEventListener('mouseup', () => { camState.isDragging = false; });
+    domEl.addEventListener('wheel', e => {
+      e.preventDefault();
+      camState.targetRadius = Math.max(1.8, Math.min(55, camState.targetRadius * (1 + e.deltaY * 0.001)));
+    }, { passive: false });
+
+    // Mobile Touch Events (1 finger orbit, 2 finger pinch + pan)
+    domEl.addEventListener('touchstart', e => {
+      if (e.touches.length === 1) {
+        camState.isDragging = true;
+        camState.dragMode = 'orbit';
+        camState.prevX = e.touches[0].clientX;
+        camState.prevY = e.touches[0].clientY;
+      } else if (e.touches.length === 2) {
+        camState.isDragging = false;
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        camState.pinchDist = Math.hypot(dx, dy);
+        camState.pinchMidX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+        camState.pinchMidY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      }
+    }, { passive: true });
+
+    domEl.addEventListener('touchmove', e => {
+      if (e.touches.length === 1 && camState.isDragging) {
+        const dx = e.touches[0].clientX - camState.prevX;
+        const dy = e.touches[0].clientY - camState.prevY;
+        camState.prevX = e.touches[0].clientX;
+        camState.prevY = e.touches[0].clientY;
+        camState.targetTheta -= dx * 0.009;
+        camState.targetPhi = Math.max(0.08, Math.min(Math.PI - 0.08, camState.targetPhi - dy * 0.009));
+      } else if (e.touches.length === 2) {
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        const dist = Math.hypot(dx, dy);
+        if (camState.pinchDist > 0) {
+          const scale = camState.pinchDist / dist;
+          camState.targetRadius = Math.max(1.8, Math.min(55, camState.targetRadius * scale));
+        }
+        camState.pinchDist = dist;
+
+        const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+        const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+        panCamera(midX - camState.pinchMidX, midY - camState.pinchMidY);
+        camState.pinchMidX = midX;
+        camState.pinchMidY = midY;
+      }
+    }, { passive: true });
+
+    domEl.addEventListener('touchend', () => {
+      camState.isDragging = false;
+      camState.pinchDist = 0;
+    });
+
+    function setCameraView(preset) {
+      if (preset === 'iso') {
+        camState.targetTheta = Math.PI / 4;
+        camState.targetPhi = Math.PI / 3.1;
+        camState.targetRadius = 6.2;
+        camState.targetCenter.set(0.4, 0.4, 0.4);
+      } else if (preset === 'xy') {
+        camState.targetTheta = -Math.PI / 2;
+        camState.targetPhi = 0.09;
+        camState.targetRadius = 6.5;
+        camState.targetCenter.set(0, 0, 0);
+      } else if (preset === 'xz') {
+        camState.targetTheta = -Math.PI / 2;
+        camState.targetPhi = Math.PI / 2;
+        camState.targetRadius = 6.5;
+        camState.targetCenter.set(0, 0, 0);
+      } else if (preset === 'yz') {
+        camState.targetTheta = 0.01;
+        camState.targetPhi = Math.PI / 2;
+        camState.targetRadius = 6.5;
+        camState.targetCenter.set(0, 0, 0);
+      }
+    }
+
+    /* =========================================================================
+       6. STATIC REFERENCE ELEMENTS (XY GRID + AXES + SPRITE LABELS)
+       ========================================================================= */
+    function createTextSprite(text, color = '#e2e8f0', bg = 'rgba(15,23,42,0.75)') {
+      const canvas = document.createElement('canvas');
+      canvas.width = 192;
+      canvas.height = 64;
+      const ctx = canvas.getContext('2d');
+      ctx.font = 'bold 26px Inter, sans-serif';
+      const w = Math.min(180, ctx.measureText(text).width + 26);
+      const x = (192 - w) / 2;
+      ctx.fillStyle = bg;
+      ctx.beginPath();
+      ctx.roundRect(x, 12, w, 40, 12);
+      ctx.fill();
+      ctx.fillStyle = color;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, 96, 33);
+      const tex = new THREE.CanvasTexture(canvas);
+      const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
+      const sprite = new THREE.Sprite(mat);
+      sprite.scale.set(0.95, 0.32, 1);
+      return sprite;
+    }
+
+    // Reference XY floor grid (z = 0, range -20 to +20)
+    const AXIS_MAX = 20;
+    let refGrid = new THREE.GridHelper(AXIS_MAX * 2, AXIS_MAX * 2, 0x334155, 0x1e293b);
+    refGrid.rotation.x = Math.PI / 2; // Place in XY plane
+    scene.add(refGrid);
+
+    // Fixed Reference Coordinate Axes (-20 to +20)
+    function makeAxisLine(from, to, color) {
+      const geo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(...from), new THREE.Vector3(...to)]);
+      const mat = new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.5 });
+      return new THREE.Line(geo, mat);
+    }
+    scene.add(makeAxisLine([-(AXIS_MAX + 0.5), 0, 0], [AXIS_MAX + 0.5, 0, 0], 0xef4444));
+    scene.add(makeAxisLine([0, -(AXIS_MAX + 0.5), 0], [0, AXIS_MAX + 0.5, 0], 0x22c55e));
+    scene.add(makeAxisLine([0, 0, -(AXIS_MAX + 0.5)], [0, 0, AXIS_MAX + 0.5], 0x3b82f6));
+
+    const labelGroup = new THREE.Group();
+    const lblX = createTextSprite('X', '#fca5a5'); lblX.position.set(AXIS_MAX + 1.1, 0, 0); labelGroup.add(lblX);
+    const lblY = createTextSprite('Y', '#86efac'); lblY.position.set(0, AXIS_MAX + 1.1, 0); labelGroup.add(lblY);
+    const lblZ = createTextSprite('Z', '#93c5fd'); lblZ.position.set(0, 0, AXIS_MAX + 1.1); labelGroup.add(lblZ);
+
+    const lblTi = createTextSprite('T(i)', '#f87171');
+    const lblTj = createTextSprite('T(j)', '#4ade80');
+    const lblTk = createTextSprite('T(k)', '#60a5fa');
+    const lblTv = createTextSprite('T(v)', '#fbbf24');
+    labelGroup.add(lblTi, lblTj, lblTk, lblTv);
+    scene.add(labelGroup);
+
+    // Axis Coordinate Numbering (Enumeración en el plano X, Y, Z)
+    const axisNumbersGroup = new THREE.Group();
+    scene.add(axisNumbersGroup);
+
+    function createTickSprite(text, color) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 96;
+      canvas.height = 64;
+      const ctx = canvas.getContext('2d');
+      ctx.font = '600 30px JetBrains Mono, monospace';
+      ctx.fillStyle = color;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, 48, 32);
+      const tex = new THREE.CanvasTexture(canvas);
+      const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
+      const sp = new THREE.Sprite(mat);
+      sp.scale.set(0.46, 0.30, 1);
+      return sp;
+    }
+
+    function isLightColor(hex) {
+      const c = hex.replace('#', '');
+      const r = parseInt(c.substring(0, 2), 16);
+      const g = parseInt(c.substring(2, 4), 16);
+      const b = parseInt(c.substring(4, 6), 16);
+      return (0.299 * r + 0.587 * g + 0.114 * b) > 150;
+    }
+
+    function rebuildAxisNumbers() {
+      while (axisNumbersGroup.children.length > 0) {
+        const ch = axisNumbersGroup.children[0];
+        if (ch.material && ch.material.map) ch.material.map.dispose();
+        if (ch.material) ch.material.dispose();
+        axisNumbersGroup.remove(ch);
+      }
+      const lightBg = isLightColor(state.bgColor);
+      const xCol = lightBg ? '#b91c1c' : '#fca5a5';
+      const yCol = lightBg ? '#15803d' : '#86efac';
+      const zCol = lightBg ? '#1d4ed8' : '#93c5fd';
+      const oCol = lightBg ? '#475569' : '#94a3b8';
+
+      // Origin 0
+      const zeroSp = createTickSprite('0', oCol);
+      zeroSp.position.set(-0.22, -0.22, 0.12);
+      axisNumbersGroup.add(zeroSp);
+
+      for (let n = -AXIS_MAX; n <= AXIS_MAX; n++) {
+        if (n === 0) continue;
+        const isMajor = (n % 5 === 0);
+        const scaleMult = isMajor ? 1.35 : 1.0;
+
+        const sx = createTickSprite(String(n), xCol);
+        sx.position.set(n, -0.32, 0.05);
+        sx.scale.multiplyScalar(scaleMult);
+        axisNumbersGroup.add(sx);
+
+        const sy = createTickSprite(String(n), yCol);
+        sy.position.set(-0.32, n, 0.05);
+        sy.scale.multiplyScalar(scaleMult);
+        axisNumbersGroup.add(sy);
+
+        const sz = createTickSprite(String(n), zCol);
+        sz.position.set(0.26, 0.26, n);
+        sz.scale.multiplyScalar(scaleMult);
+        axisNumbersGroup.add(sz);
+      }
+      axisNumbersGroup.visible = state.showAxisNumbers;
+    }
+
+    function applyBackgroundColor(hex) {
+      state.bgColor = hex;
+      scene.background = new THREE.Color(hex);
+      const lightBg = isLightColor(hex);
+
+      // Update reference grid contrast
+      scene.remove(refGrid);
+      refGrid = new THREE.GridHelper(
+        AXIS_MAX * 2, AXIS_MAX * 2,
+        lightBg ? 0x94a3b8 : 0x334155,
+        lightBg ? 0xcbd5e1 : 0x1e293b
+      );
+      refGrid.rotation.x = Math.PI / 2;
+      scene.add(refGrid);
+
+      // Update ghost wireframe contrast
+      if (ghostEdges) {
+        ghostEdges.material.color.setHex(lightBg ? 0x475569 : 0x64748b);
+        ghostEdges.material.opacity = lightBg ? 0.55 : 0.38;
+      }
+
+      rebuildAxisNumbers();
+
+      // Sync picker & swatch highlight
+      const picker = document.getElementById('bg-color-picker');
+      if (picker) picker.value = hex;
+      document.querySelectorAll('.bg-swatch').forEach(sw => {
+        const match = sw.dataset.bg.toLowerCase() === hex.toLowerCase();
+        sw.style.boxShadow = match ? '0 0 0 2px #38bdf8' : 'none';
+      });
+    }
+
+    const THEME_CONFIGS = {
+      dark: {
+        label: 'Oscuro Tech',
+        bg: '#070b14',
+        bodyClass: '',
+        meshColors: { pos: 0x38bdf8, posEdge: 0x7dd3fc, neg: 0xc084fc, negEdge: 0xe9d5ff },
+        deformGridColor: 0x38bdf8
+      },
+      light: {
+        label: 'Claro Académico',
+        bg: '#f1f5f9',
+        bodyClass: 'theme-light',
+        meshColors: { pos: 0x0284c7, posEdge: 0x0369a1, neg: 0x9333ea, negEdge: 0x7e22ce },
+        deformGridColor: 0x0284c7
+      },
+      blueprint: {
+        label: 'Plano Técnico',
+        bg: '#0a2540',
+        bodyClass: 'theme-blueprint',
+        meshColors: { pos: 0x60a5fa, posEdge: 0xe0f2fe, neg: 0xf472b6, negEdge: 0xfce7f3 },
+        deformGridColor: 0x93c5fd
+      },
+      emerald: {
+        label: 'Matriz Esmeralda',
+        bg: '#04130f',
+        bodyClass: 'theme-emerald',
+        meshColors: { pos: 0x10b981, posEdge: 0x6ee7b7, neg: 0xf59e0b, negEdge: 0xfde68a },
+        deformGridColor: 0x34d399
+      }
+    };
+
+    function applyTheme(themeKey) {
+      const cfg = THEME_CONFIGS[themeKey] || THEME_CONFIGS.dark;
+      state.theme = themeKey;
+      state.meshColors = cfg.meshColors;
+
+      document.body.classList.remove('theme-light', 'theme-blueprint', 'theme-emerald');
+      if (cfg.bodyClass) document.body.classList.add(cfg.bodyClass);
+
+      document.getElementById('theme-active-label').textContent = cfg.label;
+      document.querySelectorAll('.theme-btn').forEach(btn => {
+        const act = btn.dataset.theme === themeKey;
+        btn.className = act
+          ? 'theme-btn rounded-xl px-2.5 py-2 text-xs font-semibold bg-sky-500/20 text-sky-400 border border-sky-500/40 text-left transition'
+          : 'theme-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition';
+      });
+
+      deformGridLines.material.color.setHex(cfg.deformGridColor);
+      applyBackgroundColor(cfg.bg);
+      applyMatrixToScene(state.currentMatrix);
+    }
+
+    /* =========================================================================
+       7. DEFORMABLE 3D SPACE GRID
+       ========================================================================= */
+    const deformGridBasePts = [];
+    const G_RANGE = 4;
+    for (let a = -G_RANGE; a <= G_RANGE; a++) {
+      for (let b = -G_RANGE; b <= G_RANGE; b++) {
+        // Lines parallel to X, Y, Z on z=0 plane (and z=1 layer for depth)
+        if (b === 0) {
+          deformGridBasePts.push([-G_RANGE, a, 0], [G_RANGE, a, 0]);
+          deformGridBasePts.push([a, -G_RANGE, 0], [a, G_RANGE, 0]);
+        }
+      }
+    }
+    // Add z = 1 subtle layer
+    for (let a = -1; a <= 1; a++) {
+      deformGridBasePts.push([-1, a, 1], [1, a, 1]);
+      deformGridBasePts.push([a, -1, 1], [a, 1, 1]);
+      deformGridBasePts.push([a, -1, 0], [a, -1, 1]);
+      deformGridBasePts.push([a, 1, 0], [a, 1, 1]);
+    }
+    const deformGridPos = new Float32Array(deformGridBasePts.length * 3);
+    const deformGridGeo = new THREE.BufferGeometry();
+    deformGridGeo.setAttribute('position', new THREE.BufferAttribute(deformGridPos, 3));
+    const deformGridLines = new THREE.LineSegments(
+      deformGridGeo,
+      new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.28 })
+    );
+    scene.add(deformGridLines);
+
+    /* =========================================================================
+       8. DYNAMIC 3D ARROWS (BASIS i, j, k & CUSTOM VECTOR v)
+       ========================================================================= */
+    function create3DArrow(color, radius = 0.032) {
+      const group = new THREE.Group();
+      const shaftGeo = new THREE.CylinderGeometry(radius, radius, 1, 14);
+      shaftGeo.translate(0, 0.5, 0);
+      const headGeo = new THREE.ConeGeometry(radius * 2.8, 0.22, 16);
+      headGeo.translate(0, 0.11, 0);
+      const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.3, metalness: 0.15 });
+      const shaft = new THREE.Mesh(shaftGeo, mat);
+      const head = new THREE.Mesh(headGeo, mat);
+      group.add(shaft, head);
+      group.userData = { shaft, head };
+      return group;
+    }
+
+    function set3DArrow(arrow, vecArr) {
+      const v = new THREE.Vector3(vecArr[0], vecArr[1], vecArr[2]);
+      const len = v.length();
+      if (len < 1e-4) {
+        arrow.visible = false;
+        return;
+      }
+      arrow.visible = true;
+      const headLen = Math.min(0.22, len * 0.35);
+      const shaftLen = Math.max(0.001, len - headLen);
+      arrow.userData.shaft.scale.set(1, shaftLen, 1);
+      arrow.userData.head.scale.set(1, headLen / 0.22, 1);
+      arrow.userData.head.position.set(0, shaftLen, 0);
+      const dir = v.clone().normalize();
+      arrow.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+    }
+
+    const basisGroup = new THREE.Group();
+    const arrowI = create3DArrow(0xef4444);
+    const arrowJ = create3DArrow(0x22c55e);
+    const arrowK = create3DArrow(0x3b82f6);
+    basisGroup.add(arrowI, arrowJ, arrowK);
+    scene.add(basisGroup);
+
+    const arrowTv = create3DArrow(0xf59e0b, 0.036);
+    scene.add(arrowTv);
+
+    // Ghost original custom vector v
+    const ghostVecGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(1, 1.5, 0.5)]);
+    const ghostVecLine = new THREE.Line(
+      ghostVecGeo,
+      new THREE.LineDashedMaterial({ color: 0xfbbf24, dashSize: 0.1, gapSize: 0.07, transparent: true, opacity: 0.55 })
+    );
+    ghostVecLine.computeLineDistances();
+    scene.add(ghostVecLine);
+
+    /* =========================================================================
+       9. TRANSFORMABLE 3D TEST OBJECTS + GHOST REFERENCE
+       ========================================================================= */
+    let activeMesh = null;
+    let activeEdges = null;
+    let ghostEdges = null;
+    let baseMeshPositions = null;
+    let baseEdgePositions = null;
+
+    function buildGeometryForType(type) {
+      if (type === 'unit-cube') {
+        const g = new THREE.BoxGeometry(1, 1, 1);
+        g.translate(0.5, 0.5, 0.5);
+        return g;
+      }
+      if (type === 'centered-cube') {
+        return new THREE.BoxGeometry(2, 2, 2);
+      }
+      if (type === 'sphere') {
+        return new THREE.IcosahedronGeometry(1, 2);
+      }
+      if (type === 'house') {
+        // Asymmetric 3D house prism so reflections (det < 0) are unmistakably visible
+        const shape = new THREE.Shape();
+        shape.moveTo(0, 0);
+        shape.lineTo(1.2, 0);
+        shape.lineTo(1.2, 0.8);
+        shape.lineTo(0.85, 1.35); // asymmetric roof peak
+        shape.lineTo(0, 0.8);
+        shape.closePath();
+        const g = new THREE.ExtrudeGeometry(shape, { depth: 0.9, bevelEnabled: false });
+        return g;
+      }
+      return new THREE.BoxGeometry(1, 1, 1);
+    }
+
+    function rebuildTestObject() {
+      if (activeMesh) scene.remove(activeMesh);
+      if (activeEdges) scene.remove(activeEdges);
+      if (ghostEdges) scene.remove(ghostEdges);
+
+      const geom = buildGeometryForType(state.objectType);
+      baseMeshPositions = Float32Array.from(geom.attributes.position.array);
+
+      const mat = new THREE.MeshStandardMaterial({
+        color: 0x38bdf8,
+        transparent: true,
+        opacity: 0.32,
+        roughness: 0.35,
+        metalness: 0.1,
+        side: THREE.DoubleSide
+      });
+      activeMesh = new THREE.Mesh(geom, mat);
+      scene.add(activeMesh);
+
+      const edgeGeo = new THREE.EdgesGeometry(geom);
+      baseEdgePositions = Float32Array.from(edgeGeo.attributes.position.array);
+      activeEdges = new THREE.LineSegments(
+        edgeGeo,
+        new THREE.LineBasicMaterial({ color: 0x7dd3fc, linewidth: 1 })
+      );
+      scene.add(activeEdges);
+
+      const ghostGeo = new THREE.EdgesGeometry(buildGeometryForType(state.objectType));
+      ghostEdges = new THREE.LineSegments(
+        ghostGeo,
+        new THREE.LineBasicMaterial({ color: 0x64748b, transparent: true, opacity: 0.38 })
+      );
+      ghostEdges.visible = state.showGhost;
+      scene.add(ghostEdges);
+
+      applyMatrixToScene(state.currentMatrix);
+    }
+
+    /* =========================================================================
+       10. EIGENVECTOR INVARIANT LINES & TRAJECTORY TRAILS
+       ========================================================================= */
+    const eigenGroup = new THREE.Group();
+    scene.add(eigenGroup);
+
+    function rebuildEigenvectorVisuals(eigenData) {
+      while (eigenGroup.children.length > 0) eigenGroup.remove(eigenGroup.children[0]);
+      if (!eigenData || !eigenData.realPairs.length) return;
+
+      const colors = [0x22d3ee, 0xe879f9, 0xa3e635];
+      eigenData.realPairs.forEach((pair, idx) => {
+        const u = pair.vector;
+        const col = colors[idx % colors.length];
+        const pts = [
+          new THREE.Vector3(-u[0] * 3.5, -u[1] * 3.5, -u[2] * 3.5),
+          new THREE.Vector3(u[0] * 3.5, u[1] * 3.5, u[2] * 3.5)
+        ];
+        const geo = new THREE.BufferGeometry().setFromPoints(pts);
+        const line = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0.72 }));
+        eigenGroup.add(line);
+      });
+      eigenGroup.visible = state.showEigenvectors;
+    }
+
+    // Trajectory trails for i, j, k, v
+    const trailGroup = new THREE.Group();
+    scene.add(trailGroup);
+    function rebuildTrails() {
+      while (trailGroup.children.length > 0) trailGroup.remove(trailGroup.children[0]);
+      if (!state.showTrails) return;
+      const steps = 32;
+      const specs = [
+        { v: [1, 0, 0], color: 0xef4444 },
+        { v: [0, 1, 0], color: 0x22c55e },
+        { v: [0, 0, 1], color: 0x3b82f6 },
+        { v: state.customVec, color: 0xf59e0b }
+      ];
+      specs.forEach(sp => {
+        const pts = [];
+        for (let k = 0; k <= steps; k++) {
+          const tt = k / steps;
+          const M = getInterpolatedMatrix(tt);
+          const p = matVecMul(M, sp.v);
+          pts.push(new THREE.Vector3(p[0], p[1], p[2]));
+        }
+        const geo = new THREE.BufferGeometry().setFromPoints(pts);
+        const line = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: sp.color, transparent: true, opacity: 0.6 }));
+        trailGroup.add(line);
+      });
+    }
+
+    /* =========================================================================
+       11. APPLY MATRIX TO 3D GEOMETRY
+       ========================================================================= */
+    function transformBuffer(src, dstAttr, M) {
+      const arr = dstAttr.array;
+      for (let i = 0; i < src.length; i += 3) {
+        const x = src[i], y = src[i + 1], z = src[i + 2];
+        arr[i]     = M[0][0] * x + M[0][1] * y + M[0][2] * z;
+        arr[i + 1] = M[1][0] * x + M[1][1] * y + M[1][2] * z;
+        arr[i + 2] = M[2][0] * x + M[2][1] * y + M[2][2] * z;
+      }
+      dstAttr.needsUpdate = true;
+    }
+
+    function applyMatrixToScene(M) {
+      state.currentMatrix = M;
+
+      // Transform mesh & edges
+      if (activeMesh && baseMeshPositions) {
+        transformBuffer(baseMeshPositions, activeMesh.geometry.attributes.position, M);
+        activeMesh.geometry.computeVertexNormals();
+      }
+      if (activeEdges && baseEdgePositions) {
+        transformBuffer(baseEdgePositions, activeEdges.geometry.attributes.position, M);
+      }
+
+      // Color tint based on determinant sign / collapse
+      const curDet = det3(M);
+      if (activeMesh) {
+        if (Math.abs(curDet) < 1e-4) {
+          activeMesh.material.color.setHex(0xef4444);
+          activeEdges.material.color.setHex(0xfca5a5);
+        } else if (curDet < 0) {
+          activeMesh.material.color.setHex(state.meshColors.neg);
+          activeEdges.material.color.setHex(state.meshColors.negEdge);
+        } else {
+          activeMesh.material.color.setHex(state.meshColors.pos);
+          activeEdges.material.color.setHex(state.meshColors.posEdge);
+        }
+      }
+
+      // Transform deformable grid
+      if (state.showDeformGrid) {
+        deformGridLines.visible = true;
+        const pos = deformGridGeo.attributes.position.array;
+        for (let i = 0; i < deformGridBasePts.length; i++) {
+          const p = deformGridBasePts[i];
+          pos[i * 3]     = M[0][0] * p[0] + M[0][1] * p[1] + M[0][2] * p[2];
+          pos[i * 3 + 1] = M[1][0] * p[0] + M[1][1] * p[1] + M[1][2] * p[2];
+          pos[i * 3 + 2] = M[2][0] * p[0] + M[2][1] * p[1] + M[2][2] * p[2];
+        }
+        deformGridGeo.attributes.position.needsUpdate = true;
+      } else {
+        deformGridLines.visible = false;
+      }
+
+      // Basis vectors T(i), T(j), T(k)
+      const ti = [M[0][0], M[1][0], M[2][0]];
+      const tj = [M[0][1], M[1][1], M[2][1]];
+      const tk = [M[0][2], M[1][2], M[2][2]];
+      basisGroup.visible = state.showBasis;
+      if (state.showBasis) {
+        set3DArrow(arrowI, ti);
+        set3DArrow(arrowJ, tj);
+        set3DArrow(arrowK, tk);
+      }
+
+      // Custom vector v -> T(v)
+      const tv = matVecMul(M, state.customVec);
+      arrowTv.visible = state.showCustomVec;
+      ghostVecLine.visible = state.showCustomVec && state.showGhost;
+      if (state.showCustomVec) {
+        set3DArrow(arrowTv, tv);
+        const gv = ghostVecGeo.attributes.position.array;
+        gv[3] = state.customVec[0]; gv[4] = state.customVec[1]; gv[5] = state.customVec[2];
+        ghostVecGeo.attributes.position.needsUpdate = true;
+        ghostVecLine.computeLineDistances();
+      }
+
+      // Dynamic labels
+      labelGroup.visible = state.showLabels;
+      if (state.showLabels) {
+        lblTi.visible = state.showBasis;
+        lblTj.visible = state.showBasis;
+        lblTk.visible = state.showBasis;
+        lblTv.visible = state.showCustomVec;
+        lblTi.position.set(ti[0] * 1.15, ti[1] * 1.15, ti[2] * 1.15 + 0.14);
+        lblTj.position.set(tj[0] * 1.15, tj[1] * 1.15, tj[2] * 1.15 + 0.14);
+        lblTk.position.set(tk[0] * 1.15, tk[1] * 1.15, tk[2] * 1.15 + 0.14);
+        lblTv.position.set(tv[0] * 1.12, tv[1] * 1.12, tv[2] * 1.12 + 0.16);
+      }
+
+      // Update live HUD
+      document.getElementById('hud-ti').textContent = `(${fmtNum(ti[0])}, ${fmtNum(ti[1])}, ${fmtNum(ti[2])})`;
+      document.getElementById('hud-tj').textContent = `(${fmtNum(tj[0])}, ${fmtNum(tj[1])}, ${fmtNum(tj[2])})`;
+      document.getElementById('hud-tk').textContent = `(${fmtNum(tk[0])}, ${fmtNum(tk[1])}, ${fmtNum(tk[2])})`;
+
+      const hudDet = document.getElementById('hud-det-val');
+      hudDet.textContent = fmtNum(curDet, 2);
+      if (Math.abs(curDet) < 1e-4) {
+        hudDet.className = 'font-mono text-sm font-bold text-red-400';
+      } else if (curDet < 0) {
+        hudDet.className = 'font-mono text-sm font-bold text-purple-400';
+      } else {
+        hudDet.className = 'font-mono text-sm font-bold text-emerald-400';
+      }
+    }
+
+    function getInterpolatedMatrix(t) {
+      if (state.mode === 'compose') {
+        if (t <= 0.5) {
+          return matLerp(IDENTITY, state.compM1, t * 2);
+        } else {
+          const Mfinal = matMul(state.compM2, state.compM1);
+          return matLerp(state.compM1, Mfinal, (t - 0.5) * 2);
+        }
+      }
+      return matLerp(IDENTITY, state.targetMatrix, t);
+    }
+
+    /* =========================================================================
+       12. UI UPDATES & MATHEMATICAL ANALYSIS PANEL
+       ========================================================================= */
+    function updateAnalysisUI(A) {
+      const d = det3(A);
+      const rk = rank3(A);
+      const tr = trace3(A);
+      const eigen = solveEigen3(A);
+      state.eigenData = eigen;
+      rebuildEigenvectorVisuals(eigen);
+
+      // Rank pill & collapse alert
+      document.getElementById('hud-rank-pill').textContent = `Rango ${rk}`;
+      const banner = document.getElementById('collapse-banner');
+      if (Math.abs(d) < 1e-5) {
+        banner.classList.remove('hidden');
+        const msg = rk === 2
+          ? 'El volumen 3D colapsó en un plano bidimensional (Rango 2, Nulidad 1).'
+          : rk === 1
+            ? 'El espacio 3D colapsó en una recta unidimensional (Rango 1, Nulidad 2).'
+            : 'Todo el espacio colapsó al origen (0, 0, 0) (Rango 0, Nulidad 3).';
+        document.getElementById('collapse-detail').textContent = msg;
+      } else {
+        banner.classList.add('hidden');
+      }
+
+      // Analysis cards
+      const anDet = document.getElementById('an-det');
+      anDet.textContent = fmtNum(d, 3);
+      anDet.className = Math.abs(d) < 1e-5
+        ? 'font-mono text-lg font-bold text-red-400 mt-0.5'
+        : d < 0
+          ? 'font-mono text-lg font-bold text-purple-400 mt-0.5'
+          : 'font-mono text-lg font-bold text-emerald-400 mt-0.5';
+
+      document.getElementById('an-orient').textContent = Math.abs(d) < 1e-5
+        ? 'Espacio degenerado (sin inversa)'
+        : d < 0 ? 'Invierte orientación (reflexión)' : 'Preserva orientación espacial';
+
+      document.getElementById('an-vol').textContent = `${fmtNum(Math.abs(d), 3)} u³`;
+      document.getElementById('an-rank').textContent = `Rango: ${rk} | Nulidad: ${3 - rk}`;
+      document.getElementById('an-trace').textContent = fmtNum(tr, 2);
+
+      // Cofactor expansion breakdown
+      const c1 = A[1][1] * A[2][2] - A[1][2] * A[2][1];
+      const c2 = A[1][0] * A[2][2] - A[1][2] * A[2][0];
+      const c3 = A[1][0] * A[2][1] - A[1][1] * A[2][0];
+      document.getElementById('an-cofactor-steps').innerHTML =
+        `det(A) = (${fmtNum(A[0][0])})(${fmtNum(c1)}) − (${fmtNum(A[0][1])})(${fmtNum(c2)}) + (${fmtNum(A[0][2])})(${fmtNum(c3)}) = <strong class="text-white">${fmtNum(d, 3)}</strong>`;
+
+      // Characteristic polynomial
+      const sP = eigen.p >= 0 ? `− ${fmtNum(eigen.p)}λ²` : `+ ${fmtNum(-eigen.p)}λ²`;
+      const sQ = eigen.q >= 0 ? `+ ${fmtNum(eigen.q)}λ` : `− ${fmtNum(-eigen.q)}λ`;
+      const sR = eigen.r >= 0 ? `− ${fmtNum(eigen.r)}` : `+ ${fmtNum(-eigen.r)}`;
+      document.getElementById('an-charpoly').textContent = `p(λ) = λ³ ${sP} ${sQ} ${sR} = 0`;
+
+      // Eigenvalues & Eigenvectors list
+      const eigList = document.getElementById('an-eigen-list');
+      eigList.innerHTML = '';
+      eigen.eigenvalues.forEach((ev, idx) => {
+        const div = document.createElement('div');
+        div.className = 'rounded-xl bg-surface-900 border border-slate-800 px-2.5 py-2 text-[11px] font-mono';
+        if (Math.abs(ev.im) < 1e-5) {
+          const match = eigen.realPairs.find(rp => Math.abs(rp.lambda - ev.re) < 1e-4);
+          const vTxt = match ? `v = (${fmtNum(match.vector[0])}, ${fmtNum(match.vector[1])}, ${fmtNum(match.vector[2])})` : '';
+          div.innerHTML = `<div class="flex justify-between"><span class="text-cyan-300 font-semibold">λ${idx + 1} = ${fmtNum(ev.re, 3)}</span><span class="text-slate-400">Real</span></div>${vTxt ? `<div class="text-slate-300 mt-0.5">${vTxt}</div>` : ''}`;
+        } else {
+          const sign = ev.im >= 0 ? '+' : '−';
+          div.innerHTML = `<div class="flex justify-between"><span class="text-purple-300 font-semibold">λ${idx + 1} = ${fmtNum(ev.re, 2)} ${sign} ${fmtNum(Math.abs(ev.im), 2)}i</span><span class="text-slate-500">Complejo (rotación)</span></div>`;
+        }
+        eigList.appendChild(div);
+      });
+
+      // Custom vector T(v) = Av step-by-step
+      const v = state.customVec;
+      const tv = matVecMul(A, v);
+      document.getElementById('vec-result').textContent = `(${fmtNum(tv[0])}, ${fmtNum(tv[1])}, ${fmtNum(tv[2])})`;
+      document.getElementById('an-tv-steps').innerHTML = `
+        <div>x' = (${fmtNum(A[0][0])})(${fmtNum(v[0])}) + (${fmtNum(A[0][1])})(${fmtNum(v[1])}) + (${fmtNum(A[0][2])})(${fmtNum(v[2])}) = <strong class="text-amber-300">${fmtNum(tv[0])}</strong></div>
+        <div>y' = (${fmtNum(A[1][0])})(${fmtNum(v[0])}) + (${fmtNum(A[1][1])})(${fmtNum(v[1])}) + (${fmtNum(A[1][2])})(${fmtNum(v[2])}) = <strong class="text-amber-300">${fmtNum(tv[1])}</strong></div>
+        <div>z' = (${fmtNum(A[2][0])})(${fmtNum(v[0])}) + (${fmtNum(A[2][1])})(${fmtNum(v[1])}) + (${fmtNum(A[2][2])})(${fmtNum(v[2])}) = <strong class="text-amber-300">${fmtNum(tv[2])}</strong></div>
+      `;
+
+      // Linearity proof with u = (1, 0, 1), v = customVec, c = 2
+      const u = [1, 0, 1];
+      const uPlusV = [u[0] + v[0], u[1] + v[1], u[2] + v[2]];
+      const tSum = matVecMul(A, uPlusV);
+      const t2v = matVecMul(A, [2 * v[0], 2 * v[1], 2 * v[2]]);
+      document.getElementById('an-linearity').innerHTML = `
+        <div>• Aditividad: T(u+v) = T(u)+T(v) = (${fmtNum(tSum[0])}, ${fmtNum(tSum[1])}, ${fmtNum(tSum[2])})</div>
+        <div>• Homogeneidad (c=2): T(2v) = 2T(v) = (${fmtNum(t2v[0])}, ${fmtNum(t2v[1])}, ${fmtNum(t2v[2])})</div>
+      `;
+    }
+
+    function readMatrixInputs(animate = false) {
+      const errBox = document.getElementById('matrix-error');
+      const inputs = document.querySelectorAll('.mat-input');
+      const parsed = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+      let hasErr = false;
+      let errMsg = '';
+
+      inputs.forEach(inp => {
+        const r = Number(inp.dataset.r);
+        const c = Number(inp.dataset.c);
+        const val = parseMathExpr(inp.value);
+        if (!Number.isFinite(val)) {
+          inp.classList.add('cell-invalid');
+          hasErr = true;
+          errMsg = `Expresión inválida en celda (${r + 1}, ${c + 1}): "${inp.value}"`;
+        } else {
+          inp.classList.remove('cell-invalid');
+          parsed[r][c] = val;
+        }
+      });
+
+      if (hasErr) {
+        errBox.textContent = errMsg;
+        errBox.classList.remove('hidden');
+        return false;
+      }
+      errBox.classList.add('hidden');
+
+      state.mode = 'single';
+      state.targetMatrix = parsed;
+      document.getElementById('anim-stage-label').textContent = 'Interpolación M(t) = (1−t)I + tA';
+      updateAnalysisUI(parsed);
+      rebuildTrails();
+
+      if (animate) {
+        state.t = 0;
+        state.playing = true;
+        updatePlayButtonUI();
+      }
+      syncSliderAndScene();
+      return true;
+    }
+
+    function setMatrixInputsFromExpr(exprGrid, animate = true) {
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          document.getElementById(`m-${r}-${c}`).value = exprGrid[r][c];
+        }
+      }
+      readMatrixInputs(animate);
+    }
+
+    function syncSliderAndScene() {
+      const slider = document.getElementById('slider-t');
+      slider.value = state.t;
+      document.getElementById('t-value-label').textContent = `t = ${state.t.toFixed(2)}`;
+      if (state.mode === 'compose') {
+        document.getElementById('anim-stage-label').textContent =
+          state.t <= 0.5 ? 'Fase 1: Aplicando M₁' : 'Fase 2: Aplicando M₂ sobre M₁';
+      }
+      applyMatrixToScene(getInterpolatedMatrix(state.t));
+    }
+
+    function updatePlayButtonUI() {
+      const btn = document.getElementById('btn-play');
+      btn.innerHTML = state.playing
+        ? '<i data-lucide="pause" class="w-4 h-4 fill-current"></i>'
+        : '<i data-lucide="play" class="w-4 h-4 fill-current"></i>';
+      lucide.createIcons({ nodes: [btn] });
+    }
+
+    /* =========================================================================
+       13. PRESETS & COMPOSITION TAB RENDERING
+       ========================================================================= */
+    function renderPresetsTab() {
+      const wrap = document.getElementById('presets-container');
+      wrap.innerHTML = '';
+      PRESETS.forEach(p => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left rounded-2xl bg-surface-850 hover:bg-surface-800 border border-slate-800 hover:border-sky-500/40 p-3 transition group';
+        btn.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-white group-hover:text-sky-300 transition">${p.name}</span>
+            <span class="rounded-md bg-slate-800 px-1.5 py-0.5 text-[10px] font-medium text-slate-400">${p.category}</span>
+          </div>
+          <p class="text-[11px] text-slate-400 mt-1">${p.desc}</p>
+        `;
+        btn.addEventListener('click', () => {
+          setMatrixInputsFromExpr(p.expr, true);
+          // Close mobile sheet slightly so user sees the 3D animation immediately!
+          if (window.innerWidth < 1024) closeMobileSheet();
+        });
+        wrap.appendChild(btn);
+      });
+    }
+
+    function renderMiniMatrix(elId, M) {
+      const el = document.getElementById(elId);
+      el.innerHTML = M.flat().map(v => `<span>${fmtNum(v, 2)}</span>`).join('');
+    }
+
+    function updateCompositionUI() {
+      const M1 = state.compM1;
+      const M2 = state.compM2;
+      const M2M1 = matMul(M2, M1);
+      const M1M2 = matMul(M1, M2);
+      const commutes = matsEqual(M2M1, M1M2);
+
+      renderMiniMatrix('comp-m1-preview', M1);
+      renderMiniMatrix('comp-m2-preview', M2);
+      renderMiniMatrix('comp-res-preview', M2M1);
+
+      const box = document.getElementById('comp-comm-box');
+      const badge = document.getElementById('comp-comm-badge');
+      const note = document.getElementById('comp-comm-note');
+
+      if (commutes) {
+        box.className = 'rounded-2xl bg-emerald-950/30 border border-emerald-500/35 p-3 text-xs space-y-2';
+        badge.className = 'rounded-full bg-emerald-500/20 text-emerald-300 px-2 py-0.5 text-[10px] font-bold';
+        badge.textContent = 'M₂M₁ = M₁M₂ (Conmutan)';
+        note.textContent = 'En este caso particular, invertir el orden produce exactamente la misma matriz resultante.';
+      } else {
+        box.className = 'rounded-2xl bg-amber-950/30 border border-amber-500/40 p-3 text-xs space-y-2';
+        badge.className = 'rounded-full bg-amber-500/20 text-amber-300 px-2 py-0.5 text-[10px] font-bold';
+        badge.textContent = 'M₂M₁ ≠ M₁M₂ (No conmutan)';
+        note.textContent = 'El orden importa: aplicar M₁ y luego M₂ genera una deformación distinta a M₂ y luego M₁. Pulsa "Invertir orden" para compararlo en 3D.';
+      }
+    }
+
+    function initCompositionSelectors() {
+      const sel1 = document.getElementById('comp-m1-select');
+      const sel2 = document.getElementById('comp-m2-select');
+      PRESETS.forEach(p => {
+        const o1 = document.createElement('option'); o1.value = p.id; o1.textContent = p.name; sel1.appendChild(o1);
+        const o2 = document.createElement('option'); o2.value = p.id; o2.textContent = p.name; sel2.appendChild(o2);
+      });
+      sel1.value = state.compM1Id;
+      sel2.value = state.compM2Id;
+
+      sel1.addEventListener('change', () => {
+        state.compM1Id = sel1.value;
+        state.compM1 = exprToMatrix(PRESETS.find(p => p.id === sel1.value).expr);
+        updateCompositionUI();
+      });
+      sel2.addEventListener('change', () => {
+        state.compM2Id = sel2.value;
+        state.compM2 = exprToMatrix(PRESETS.find(p => p.id === sel2.value).expr);
+        updateCompositionUI();
+      });
+
+      document.getElementById('btn-swap-comp').addEventListener('click', () => {
+        [state.compM1Id, state.compM2Id] = [state.compM2Id, state.compM1Id];
+        [state.compM1, state.compM2] = [state.compM2, state.compM1];
+        sel1.value = state.compM1Id;
+        sel2.value = state.compM2Id;
+        updateCompositionUI();
+      });
+
+      document.getElementById('btn-apply-comp-seq').addEventListener('click', () => {
+        state.mode = 'compose';
+        const Mfinal = matMul(state.compM2, state.compM1);
+        state.targetMatrix = Mfinal;
+        updateAnalysisUI(Mfinal);
+        rebuildTrails();
+        state.t = 0;
+        state.playing = true;
+        updatePlayButtonUI();
+        syncSliderAndScene();
+        if (window.innerWidth < 1024) closeMobileSheet();
+      });
+
+      document.getElementById('btn-load-comp-mat').addEventListener('click', () => {
+        const Mfinal = matMul(state.compM2, state.compM1);
+        const expr = Mfinal.map(row => row.map(v => fmtNum(v, 3)));
+        setMatrixInputsFromExpr(expr, true);
+        switchTab('matrix');
+        if (window.innerWidth < 1024) closeMobileSheet();
+      });
+
+      updateCompositionUI();
+    }
+
+    /* =========================================================================
+       14. TABS, MOBILE SHEET & EVENT LISTENERS
+       ========================================================================= */
+    const panelEl = document.getElementById('control-panel');
+    const sheetHint = document.getElementById('mobile-sheet-hint');
+    const sheetChev = document.getElementById('mobile-sheet-chevron');
+
+    function openMobileSheet() {
+      panelEl.classList.add('sheet-open');
+      sheetHint.textContent = 'Cerrar';
+      sheetChev.style.transform = 'rotate(180deg)';
+    }
+    function closeMobileSheet() {
+      panelEl.classList.remove('sheet-open');
+      sheetHint.textContent = 'Abrir';
+      sheetChev.style.transform = 'rotate(0deg)';
+    }
+    document.getElementById('mobile-sheet-toggle').addEventListener('click', () => {
+      if (panelEl.classList.contains('sheet-open')) closeMobileSheet();
+      else openMobileSheet();
+    });
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = active
+          ? 'tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-semibold bg-sky-500/15 text-sky-400 border border-sky-500/30 transition'
+          : 'tab-btn flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl text-[11px] font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent transition';
+      });
+    }
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Matrix inputs live update
+    document.querySelectorAll('.mat-input').forEach(inp => {
+      inp.addEventListener('input', () => readMatrixInputs(false));
+      inp.addEventListener('keydown', e => {
+        if (e.key === 'Enter') readMatrixInputs(true);
+      });
+    });
+
+    document.getElementById('btn-animate-apply').addEventListener('click', () => {
+      if (readMatrixInputs(true) && window.innerWidth < 1024) closeMobileSheet();
+    });
+
+    document.getElementById('btn-identity').addEventListener('click', () => {
+      setMatrixInputsFromExpr([['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']], true);
+    });
+
+    document.getElementById('btn-random-mat').addEventListener('click', () => {
+      const vals = [-1.5, -1, -0.5, 0, 0.5, 1, 1.5, 2];
+      const pick = () => String(vals[Math.floor(Math.random() * vals.length)]);
+      const expr = [[pick(), pick(), pick()], [pick(), pick(), pick()], [pick(), pick(), pick()]];
+      setMatrixInputsFromExpr(expr, true);
+    });
+
+    // Quick parametric slider
+    const quickAxis = document.getElementById('quick-axis');
+    const quickSlider = document.getElementById('quick-param-slider');
+    const quickLbl = document.getElementById('quick-angle-label');
+    function applyQuickParam() {
+      const axis = quickAxis.value;
+      const val = Number(quickSlider.value);
+      if (axis === 'shear') {
+        const k = (val / 90).toFixed(2);
+        quickLbl.textContent = `k = ${k}`;
+        setMatrixInputsFromExpr([['1', k, '0'], ['0', '1', '0'], ['0', '0', '1']], false);
+      } else {
+        quickLbl.textContent = `${val}°`;
+        const c = `cos(${val}°)`;
+        const s = `sen(${val}°)`;
+        const ns = `-sen(${val}°)`;
+        if (axis === 'z') setMatrixInputsFromExpr([[c, ns, '0'], [s, c, '0'], ['0', '0', '1']], false);
+        if (axis === 'x') setMatrixInputsFromExpr([['1', '0', '0'], ['0', c, ns], ['0', s, c]], false);
+        if (axis === 'y') setMatrixInputsFromExpr([[c, '0', s], ['0', '1', '0'], [ns, '0', c]], false);
+      }
+      state.t = 1;
+      syncSliderAndScene();
+    }
+    quickSlider.addEventListener('input', applyQuickParam);
+    quickAxis.addEventListener('change', applyQuickParam);
+
+    // Custom vector inputs
+    ['vec-x', 'vec-y', 'vec-z'].forEach((id, idx) => {
+      document.getElementById(id).addEventListener('input', e => {
+        const n = parseFloat(e.target.value);
+        state.customVec[idx] = Number.isFinite(n) ? n : 0;
+        updateAnalysisUI(state.targetMatrix);
+        rebuildTrails();
+        applyMatrixToScene(state.currentMatrix);
+      });
+    });
+
+    // Object selector buttons
+    document.querySelectorAll('.obj-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.objectType = btn.dataset.obj;
+        document.querySelectorAll('.obj-btn').forEach(b => {
+          const act = b === btn;
+          b.className = act
+            ? 'obj-btn rounded-xl px-2.5 py-2 text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/40 text-left transition'
+            : 'obj-btn rounded-xl px-2.5 py-2 text-xs font-medium bg-surface-900 text-slate-300 border border-slate-800 hover:border-slate-600 text-left transition';
+        });
+        rebuildTestObject();
+      });
+    });
+
+    // Checkboxes
+    document.getElementById('chk-ghost').addEventListener('change', e => {
+      state.showGhost = e.target.checked;
+      if (ghostEdges) ghostEdges.visible = state.showGhost;
+      applyMatrixToScene(state.currentMatrix);
+    });
+    document.getElementById('chk-deform-grid').addEventListener('change', e => {
+      state.showDeformGrid = e.target.checked;
+      applyMatrixToScene(state.currentMatrix);
+    });
+    document.getElementById('chk-eigenvectors').addEventListener('change', e => {
+      state.showEigenvectors = e.target.checked;
+      eigenGroup.visible = state.showEigenvectors;
+    });
+    document.getElementById('chk-trails').addEventListener('change', e => {
+      state.showTrails = e.target.checked;
+      rebuildTrails();
+    });
+    document.getElementById('chk-labels').addEventListener('change', e => {
+      state.showLabels = e.target.checked;
+      applyMatrixToScene(state.currentMatrix);
+    });
+    document.getElementById('chk-basis').addEventListener('change', e => {
+      state.showBasis = e.target.checked;
+      applyMatrixToScene(state.currentMatrix);
+    });
+    document.getElementById('chk-show-vec').addEventListener('change', e => {
+      state.showCustomVec = e.target.checked;
+      applyMatrixToScene(state.currentMatrix);
+    });
+    document.getElementById('chk-axis-numbers').addEventListener('change', e => {
+      state.showAxisNumbers = e.target.checked;
+      axisNumbersGroup.visible = state.showAxisNumbers;
+    });
+    document.querySelectorAll('.theme-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyTheme(btn.dataset.theme));
+    });
+    document.querySelectorAll('.bg-swatch').forEach(sw => {
+      sw.addEventListener('click', () => applyBackgroundColor(sw.dataset.bg));
+    });
+    document.getElementById('bg-color-picker').addEventListener('input', e => {
+      applyBackgroundColor(e.target.value);
+    });
+
+    // Playback bar
+    document.getElementById('btn-play').addEventListener('click', () => {
+      if (!state.playing && state.t >= 0.995) state.t = 0;
+      state.playing = !state.playing;
+      updatePlayButtonUI();
+    });
+    document.getElementById('btn-reset-t').addEventListener('click', () => {
+      state.playing = false;
+      state.t = 0;
+      updatePlayButtonUI();
+      syncSliderAndScene();
+    });
+    document.getElementById('slider-t').addEventListener('input', e => {
+      state.playing = false;
+      state.t = parseFloat(e.target.value);
+      updatePlayButtonUI();
+      syncSliderAndScene();
+    });
+    document.getElementById('btn-loop').addEventListener('click', e => {
+      state.loop = !state.loop;
+      e.currentTarget.className = state.loop
+        ? 'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sky-500/20 text-sky-400 border border-sky-500/40 transition'
+        : 'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-800 text-slate-400 hover:text-white transition';
+    });
+    const speeds = [0.5, 1, 2];
+    document.getElementById('btn-speed').addEventListener('click', e => {
+      const nextIdx = (speeds.indexOf(state.speed) + 1) % speeds.length;
+      state.speed = speeds[nextIdx];
+      e.currentTarget.textContent = `${state.speed}x`;
+    });
+
+    // Camera buttons
+    document.querySelectorAll('.cam-btn').forEach(btn => {
+      btn.addEventListener('click', () => setCameraView(btn.dataset.cam));
+    });
+    document.getElementById('btn-cam-reset').addEventListener('click', () => setCameraView('iso'));
+
+    // Info modal
+    const modal = document.getElementById('info-modal');
+    document.getElementById('btn-info-modal').addEventListener('click', () => modal.classList.remove('hidden'));
+    document.getElementById('btn-close-modal').addEventListener('click', () => modal.classList.add('hidden'));
+    modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+
+    /* =========================================================================
+       15. ANIMATION LOOP & RESIZE HANDLER
+       ========================================================================= */
+    function handleResize() {
+      const w = container.clientWidth;
+      const h = container.clientHeight;
+      if (w > 0 && h > 0) {
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+      }
+    }
+    window.addEventListener('resize', handleResize);
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const dt = state.lastFrameTime ? Math.min(0.05, (now - state.lastFrameTime) / 1000) : 0.016;
+      state.lastFrameTime = now;
+
+      if (state.playing) {
+        const rate = (state.mode === 'compose' ? 0.35 : 0.55) * state.speed;
+        state.t += dt * rate;
+        if (state.t >= 1) {
+          if (state.loop) {
+            state.t = 0;
+          } else {
+            state.t = 1;
+            state.playing = false;
+            updatePlayButtonUI();
+          }
+        }
+        syncSliderAndScene();
+      }
+
+      updateCameraPosition();
+      renderer.render(scene, camera);
+    }
+
+    /* =========================================================================
+       16. INITIALIZATION
+       ========================================================================= */
+    lucide.createIcons();
+    renderPresetsTab();
+    initCompositionSelectors();
+    rebuildTestObject();
+    rebuildAxisNumbers();
+    // Start with an engaging non-trivial matrix (Rotación 45° en Z + leve escalamiento) so it looks immediately alive
+    setMatrixInputsFromExpr([['cos(45°)', '-sen(45°)', '0'], ['sen(45°)', 'cos(45°)', '0'], ['0', '0', '1.2']], true);
+    requestAnimationFrame(animate);
+  </script>
+</body>
+</html>
